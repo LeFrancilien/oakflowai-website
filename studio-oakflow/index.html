@@ -65,6 +65,7 @@ section>h2,.titre h2{font-size:clamp(30px,4vw,50px);max-width:14em}
 /* trente secondes */
 .bande{display:grid;grid-template-columns:8fr 6fr 11fr 7fr;gap:6px;margin-top:48px}
 .temps>div{height:clamp(190px,21vw,280px);border-radius:3px;background:var(--carte) center/cover;display:flex;align-items:end;padding:16px;font:700 clamp(24px,2.5vw,42px)/.95 'Space Grotesk'}
+.temps>.offre{flex-direction:column;justify-content:end;align-items:center;gap:10px;text-align:center;font:500 14px/1.3 'DM Sans'}.offre em{font:700 15px/1 'Space Grotesk';color:#170d00;background:var(--lampe);padding:9px 12px;border-radius:3px}
 .temps b{display:block;margin-top:16px;color:var(--lampe);font:700 19px/1.2 'Space Grotesk';letter-spacing:-.02em}.temps p{margin-top:8px;color:var(--gris);font-size:15px;padding-right:16px}
 
 /* offres */
@@ -159,7 +160,7 @@ footer{border-top:1px solid var(--trait);padding:28px var(--marge) 40px;display:
       <div class="temps"><div style="background-image:url(/studio-oakflow/media/temps-1.webp)"></div><b>0 à 8 s</b><p>La caméra part de l'espace et descend jusqu'à votre rue.</p></div>
       <div class="temps"><div style="background-image:url(/studio-oakflow/media/temps-2.webp)"></div><b>8 à 12 s</b><p>Votre vraie façade, vitrine allumée.</p></div>
       <div class="temps"><div style="background-image:url(/studio-oakflow/media/temps-3.webp)"></div><b>12 à 23 s</b><p>Quatre ou cinq produits en gros plan, avec leur prix si vous le souhaitez.</p></div>
-      <div class="temps"><div style="background-image:url(/studio-oakflow/media/temps-4.webp);background-position:50% 100%"></div><b>23 à 30 s</b><p>La promotion, l'adresse, les horaires.</p></div>
+      <div class="temps"><div class="offre" style="background-image:linear-gradient(transparent 45%,rgba(8,2,2,.85) 78%),url(/studio-oakflow/media/temps-4.webp)"><span>Midi et soir, du mardi au samedi</span><em>Réservez votre table</em></div><b>23 à 30 s</b><p>La promotion, l'adresse, les horaires.</p></div>
     </div>
   </section>
 
@@ -224,7 +225,7 @@ footer{border-top:1px solid var(--trait);padding:28px var(--marge) 40px;display:
     <a class="bouton" href="/?service=studio#cta">Demander une vidéo</a>
   </section>
 </main>
-<footer><span>Studio Oakflow, Cyril De la Rue, Clichy</span><a href="/">Oakflow AI</a><a href="/mentions-legales">Mentions légales et confidentialité</a><span>Images : NASA GIBS (VIIRS), IGN BD ORTHO et BD TOPO, Licence Ouverte 2.0. La rue de l'ouverture est une image générée par IA.</span></footer>
+<footer><span>Studio Oakflow, Cyril De la Rue, Clichy</span><a href="/">Oakflow AI</a><a href="/mentions-legales">Mentions légales et confidentialité</a><span>Images : NASA GIBS (VIIRS), IGN BD ORTHO et BD TOPO, Licence Ouverte 2.0. La rue de l'ouverture et les photos du restaurant sont des images générées par IA.</span></footer>
 
 <script>
 const calme = matchMedia('(prefers-reduced-motion: reduce)'), etroit = matchMedia('(max-width:900px)');
