@@ -1,6 +1,6 @@
 # Oakflow AI
 
-> Oakflow AI est un cabinet de conseil spécialisé en automatisation IA et déploiement de workflows n8n sur-mesure pour les PME et TPE françaises. Fondé par Cyril DE LA RUE, consultant expert avec 20 ans d'expérience en optimisation des processus métiers. Basé à Clichy La Garenne (Hauts-de-Seine, France).
+> Oakflow AI est un cabinet de conseil spécialisé en automatisation IA et déploiement de workflows n8n sur-mesure pour les PME et TPE françaises. Fondé par Cyril DE LA RUE, consultant, 20 ans de terrain, entre l'hôtellerie et la vente technique. Basé à Clichy La Garenne (Hauts-de-Seine, France).
 
 ## Pages principales
 
