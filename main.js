@@ -512,7 +512,7 @@ bars.forEach(b => {
     }
 
     const obs = new IntersectionObserver(entrees => {
-        if (!entrees[0].isIntersecting) return;
+        if (!entrees.some(e => e.isIntersecting)) return;
         obs.disconnect();
         jouer();
     }, { threshold: .5 });
@@ -539,7 +539,7 @@ bars.forEach(b => {
     replay.addEventListener('click', play);
 
     const obs = new IntersectionObserver(entries => {
-        if (!entries[0].isIntersecting) return;
+        if (!entries.some(e => e.isIntersecting)) return;
         obs.disconnect();
         play();
     }, { rootMargin: '0px 0px -25% 0px' });
