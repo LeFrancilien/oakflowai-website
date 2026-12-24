@@ -1,8 +1,9 @@
-// ── Consentement RGPD + GA4 ──
-// Source unique pour tout le site : charge GA4 et injecte la bannière depuis
+// ── Consentement RGPD + mesure d'audience ──
+// Source unique pour tout le site : charge GA4 et Clarity après accord, et injecte la bannière depuis
 // le JS, pour que les 42 pages soient mesurées et pas seulement l'accueil.
 const OakflowGA = (function () {
     const GA_ID = 'G-6KG336J754';
+    const CLARITY_ID = 'xqyn849zfm';
     const CONSENT_KEY = 'oakflow_cookie_consent';
 
     // Le stub gtag est déjà dans le <head> de certaines pages. On ne le
@@ -24,6 +25,13 @@ const OakflowGA = (function () {
         document.head.appendChild(s);
         gtag('consent', 'update', { 'analytics_storage': 'granted' });
         gtag('config', GA_ID);
+
+        window.clarity = window.clarity || function () { (window.clarity.q = window.clarity.q || []).push(arguments); };
+        const c = document.createElement('script');
+        c.async = true;
+        c.src = 'https://www.clarity.ms/tag/' + CLARITY_ID;
+        document.head.appendChild(c);
+        window.clarity('consent');
     }
 
     function buildBanner() {
@@ -33,7 +41,7 @@ const OakflowGA = (function () {
       <div id="rgpd-consent-inner">
         <div id="rgpd-consent-text">
           <strong>🍪 Cookies &amp; confidentialité</strong>
-          <p>Nous utilisons Google Analytics pour analyser le trafic de notre site et améliorer votre expérience. Aucune donnée personnelle n'est partagée à des tiers.</p>
+          <p>Avec votre accord, Google Analytics et Microsoft Clarity mesurent l'utilisation du site : pages vues, clics et défilement. Si vous refusez, ils ne sont pas chargés.</p>
         </div>
         <div id="rgpd-consent-btns">
           <button id="rgpd-consent-decline" type="button">Refuser</button>
