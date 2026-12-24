@@ -102,7 +102,7 @@
           "name": "Est-ce que l'agent IA va remplacer complètement mon équipe support ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Non, et ce n'est d'ailleurs pas l'objectif recommandé. La plupart des déploiements visent une résolution automatique de 30 à 60% des demandes répétitives, le reste étant escaladé à un conseiller humain avec le contexte déjà préparé."
+            "text": "Non, et ce n'est d'ailleurs pas l'objectif recommandé. L'agent traite les demandes répétitives, le reste est transmis à un conseiller humain avec le contexte déjà préparé."
           }
         },
         {
@@ -372,9 +372,7 @@
         </a>
         <ul class="nav-links">
             <li><a href="/solutions-ia-entreprise">Solutions&nbsp;IA</a></li>
-            <li><a href="/automatisation-n8n">Automatisation&nbsp;n8n</a></li>
             <li><a href="/votre-expert">Expert&nbsp;IA</a></li>
-            <li><a href="/#usecases">Cas&nbsp;d'usage</a></li>
             <li><a href="/#pricing">Tarifs</a></li>
             <li><a href="/blog">Blog</a></li>
         </ul>
@@ -387,9 +385,7 @@
     <div class="mobile-menu" id="mobileMenu">
         <nav class="mobile-menu-nav">
             <a href="/solutions-ia-entreprise" class="mobile-menu-link">Solutions IA</a>
-            <a href="/automatisation-n8n" class="mobile-menu-link">Automatisation n8n</a>
             <a href="/votre-expert" class="mobile-menu-link">Expert IA</a>
-            <a href="/#usecases" class="mobile-menu-link">Cas d'usage</a>
             <a href="/#pricing" class="mobile-menu-link">Tarifs</a>
             <a href="/blog" class="mobile-menu-link">Blog</a>
         </nav>
@@ -442,7 +438,7 @@
 
         <p>La différence essentielle avec un chatbot générique tient à trois éléments. D'abord, la base de connaissances : l'agent est nourri de vos FAQ, vos conditions générales, votre historique de tickets résolus, vos procédures internes, généralement via une technique appelée RAG (retrieval augmented generation), qui va chercher les passages pertinents avant de générer une réponse. Ensuite, les garde-fous : un prompt système précis, des règles métier, des limites explicites sur ce que l'agent a le droit de dire ou de faire. Enfin, l'orchestration : la mécanique qui connecte le LLM à vos outils réels (Zendesk, Freshdesk, HubSpot, votre CRM maison), souvent bâtie avec n8n pour éviter de dépendre d'une seule plateforme propriétaire.</p>
 
-        <p>Un agent IA support client bien conçu ne cherche pas à remplacer 100% des interactions humaines. Dans la majorité des déploiements que l'on observe sur le marché, le taux de résolution automatique se situe plutôt entre 30 et 60% des demandes entrantes, le reste étant escaladé vers un conseiller avec le contexte déjà préparé. C'est cette proportion réaliste, et non un fantasme de « zéro humain », qui doit guider le cadrage du projet.</p>
+        <p>Un agent IA support client bien conçu ne cherche pas à remplacer 100% des interactions humaines. Il traite les demandes répétitives et transmet le reste à un conseiller, avec le contexte déjà préparé. Le cadrage du projet consiste à décider où passe cette frontière.</p>
 
         <h2 id="methode">Comment ça marche : la méthode en 7 étapes</h2>
 
@@ -493,11 +489,11 @@
         </table>
         </div>
 
-        <p>La majorité des PME accompagnées trouvent dans l'approche low-code orchestrée un bon compromis entre personnalisation réelle et délai de mise en œuvre raisonnable, généralement entre 2 et 8 semaines selon le nombre de canaux et d'outils à connecter. Pour le détail des fourchettes de budget associées à ce type de projet, notre article dédié traite spécifiquement du <a href="/blog/combien-coute-automatisation-n8n-pme">coût d'une automatisation n8n pour une PME</a>.</p>
+        <p>Pour une PME, l'approche low-code orchestrée est souvent un bon compromis entre personnalisation réelle et délai de mise en œuvre raisonnable, généralement entre 2 et 8 semaines selon le nombre de canaux et d'outils à connecter.</p>
 
         <h2 id="erreurs">Erreurs à éviter</h2>
 
-        <p>La checklist ci-dessous rassemble les erreurs les plus fréquentes observées sur ce type de projet, dans l'ordre où elles se manifestent généralement.</p>
+        <p>La checklist ci-dessous rassemble les erreurs à éviter sur ce type de projet.</p>
 
         <ol>
             <li><strong>Vouloir couvrir tous les canaux dès le lancement.</strong> Multiplier chat, email et vocal simultanément dilue les efforts de test et retarde la mise en production. Un canal maîtrisé vaut mieux que trois canaux approximatifs.</li>
@@ -517,25 +513,6 @@
 
         <p>Un second insight, rarement mis en avant, concerne la boucle de feedback humaine. La valeur d'un agent IA support client ne vient pas principalement du modèle choisi au départ (les différences entre grands modèles se resserrent d'une version à l'autre), elle vient de la boucle continue où les conseillers humains corrigent, valident ou réécrivent les réponses générées, et où ces corrections viennent enrichir la base de connaissances. Un agent IA sans boucle de feedback organisée stagne au niveau de qualité du jour de son lancement. Un agent IA avec une boucle de feedback structurée (même simple, quelques heures par semaine de relecture des tickets escaladés) s'améliore mois après mois. C'est cette discipline opérationnelle, plus que la sophistication technique, qui sépare les projets qui tiennent dans la durée de ceux qui sont abandonnés après six mois.</p>
 
-        <div class="case-card">
-            <span class="case-label">Cas client anonymisé</span>
-            <p><strong>E-commerce B2B</strong> — une PME recevant environ 1 200 tickets par mois (suivi de commande, disponibilité produit, questions de facturation), traités jusque-là à 100% manuellement par une équipe de trois conseillers débordés en période de pic.</p>
-            <div class="result-grid">
-                <div class="result-card">
-                    <span class="result-val">~1 200</span>
-                    <span class="result-lbl">tickets / mois</span>
-                </div>
-                <div class="result-card">
-                    <span class="result-val">45%</span>
-                    <span class="result-lbl">résolus automatiquement</span>
-                </div>
-                <div class="result-card">
-                    <span class="result-val">3 mois</span>
-                    <span class="result-lbl">de boucle de feedback</span>
-                </div>
-            </div>
-            <p>Le déclic n'a pas été le choix du modèle, mais la mise en place d'une relecture hebdomadaire des tickets escaladés : chaque correction de conseiller venait enrichir la base de connaissances. Le taux de résolution automatique est passé d'environ 28% au lancement à 45% après trois mois, sur le seul canal chat, le reste étant transféré aux conseillers avec le contexte déjà préparé.</p>
-        </div>
 
         <section id="faq" class="article-faq">
             <h2>FAQ — Agent IA pour le support client</h2>
@@ -562,12 +539,12 @@
 
             <div class="faq-item">
                 <h3>Est-ce que l'agent IA va remplacer complètement mon équipe support ?</h3>
-                <p>Non, et ce n'est d'ailleurs pas l'objectif recommandé. La plupart des déploiements visent une résolution automatique de <strong>30 à 60%</strong> des demandes répétitives, le reste étant escaladé à un conseiller humain avec le contexte déjà préparé.</p>
+                <p>Non, et ce n'est d'ailleurs pas l'objectif recommandé. L'agent traite les demandes répétitives, le reste est transmis à un conseiller humain avec le contexte déjà préparé.</p>
             </div>
 
             <div class="faq-item">
                 <h3>Combien coûte la mise en place d'un tel agent pour une PME ?</h3>
-                <p>Le coût varie fortement selon le périmètre, les outils à connecter et le canal choisi. Notre article dédié détaille les <a href="/blog/combien-coute-automatisation-n8n-pme">fourchettes de prix d'une automatisation n8n pour une PME</a>, incluant ce type de projet.</p>
+                <p>Le coût varie fortement selon le périmètre, les outils à connecter et le canal choisi. Il se chiffre après un premier échange sur ces trois points.</p>
             </div>
         </section>
 
@@ -610,8 +587,8 @@
             </div>
             <div class="footer-col">
                 <h3>Société</h3>
-                <a href="/#about">À propos</a>
-                <a href="mailto:contact@oakflowai.com">Contact</a>
+                <a href="/#expert">À propos</a>
+                <a href="mailto:oakflowai@gmail.com">Contact</a>
                 <a href="https://www.linkedin.com/in/de-la-rue/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
                 <a href="/mentions-legales">Mentions Légales &amp; RGPD</a>
             </div>

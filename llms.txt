@@ -4,7 +4,7 @@
 
 ## Pages principales
 
-- [Accueil](https://www.oakflowai.com/): Présentation des services, cas d'usage, tarifs et témoignages clients
+- [Accueil](https://www.oakflowai.com/): Présentation des services et tarifs
 - [Automatisation n8n pour PME et TPE](https://www.oakflowai.com/automatisation-n8n): Agence et expert n8n en France. Définition de n8n, comparatif n8n / Make / Zapier, tarifs, ROI, hébergement souverain en France
 - [Solutions IA pour entreprises et PME](https://www.oakflowai.com/solutions-ia-entreprise): Chatbot IA sur mesure, assistant vocal intelligent, agents IA orchestrateurs, audit IA gratuit. Tarifs et délais de déploiement
 - [Calculateur de ROI automatisation n8n](https://www.oakflowai.com/tools/calculateur-roi-n8n): Outil gratuit d'estimation des heures et euros récupérés par an, sans email
@@ -17,7 +17,6 @@
 - Intégration LLM : GPT-4o, Claude, injection IA dans les flux métiers
 - Chatbot personnalisé avec RAG : base de connaissance client, interface utilisateur, déploiement
 - Assistant Vocal Intelligent : agent vocal IA, prise de RDV, qualification lead automatique
-- Mentoring n8n : formation pratique pour équipes PME/TPE
 - Agents IA multi-tâches : orchestrateur avec sous-agents Mail, Calendrier, CRM, Recherche
 
 ## Tarifs (à partir de)
@@ -30,30 +29,14 @@
 - Chatbot IA sur mesure : à partir de 1 500€, opérationnel en 2 à 3 semaines
 - Assistant Vocal Intelligent : 3 000 à 8 000€, opérationnel en 4 à 8 semaines
 - Agent IA orchestrateur : 3 000 à 8 000€, opérationnel en 4 à 8 semaines
-- Mentoring n8n : 150€/h
 - Audit & Architecture : 350€
 - Audit initial ROI : GRATUIT (30 min)
-
-## Cas d'usage réels déployés
-
-- Traitement automatique de 400 factures fournisseurs/mois — 30h économisées
-- Enrichissement & qualification leads B2B : 2000+ leads/semaine, 80% taux de qualification
-- Génération automatique devis, contrats et factures via agent Telegram
-- Agent multi-tâches orchestrateur : Mail, Agenda, Recherche web, CRM — 24/7
-
-## Résultats clients
-
-- Gain de temps sur les déploiements documentés : 20 à 30 heures par mois selon le volume traité
-- Cabinet comptable (Levallois) : 400 factures/mois traitées automatiquement, 30h récupérées
-- Agence digitale B2B (Paris) : taux de closing passé de 8% à 22% en 3 mois
-- Studio recrutement (Boulogne-Billancourt) : 20h de saisie économisées/mois
-- PME industrielle (Nanterre) : 80 appels/jour qualifiés, zéro appel perdu
 
 ## À propos de l'auteur
 
 Cyril DE LA RUE — Consultant en Automatisation IA
 - LinkedIn : https://www.linkedin.com/in/de-la-rue/
-- Email : contact@oakflowai.com
+- Email : oakflowai@gmail.com
 - Téléphone : +33 7 59 69 67 69
 - Localisation : Clichy La Garenne, 92110, France
 

@@ -3,11 +3,11 @@
   <channel>
     <title>Oakflow AI — Blog Automatisation IA pour PME</title>
     <link>https://www.oakflowai.com/blog</link>
-    <description>Guides pratiques, retours d'expérience et outils pour automatiser votre PME avec n8n, l'IA et les LLM.</description>
+    <description>Guides pratiques et outils pour automatiser votre PME avec n8n, l'IA et les LLM.</description>
     <language>fr-FR</language>
     <copyright>© 2026 Oakflow AI — Cyril DE LA RUE</copyright>
-    <managingEditor>contact@oakflowai.com (Cyril DE LA RUE)</managingEditor>
-    <webMaster>contact@oakflowai.com (Cyril DE LA RUE)</webMaster>
+    <managingEditor>oakflowai@gmail.com (Cyril DE LA RUE)</managingEditor>
+    <webMaster>oakflowai@gmail.com (Cyril DE LA RUE)</webMaster>
     <lastBuildDate>Fri, 24 Jul 2026 10:00:00 +0200</lastBuildDate>
     <atom:link href="https://www.oakflowai.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -22,7 +22,7 @@
       <guid isPermaLink="true">https://www.oakflowai.com/blog/meilleurs-skills-claude</guid>
       <pubDate>Fri, 24 Jul 2026 10:00:00 +0200</pubDate>
       <description>Quels skills Claude installer en 2026 ? Sélection commentée des skills officiels Anthropic, coût réel en tokens, pièges d'installation selon l'environnement et usages concrets en PME.</description>
-      <author>contact@oakflowai.com (Cyril DE LA RUE)</author>
+      <author>oakflowai@gmail.com (Cyril DE LA RUE)</author>
       <category>Comparatif</category>
       <category>Claude Code</category>
       <category>IA PME</category>
@@ -33,47 +33,11 @@
       <link>https://www.oakflowai.com/blog/comment-creer-agent-ia-personnalise-support-client</link>
       <guid isPermaLink="true">https://www.oakflowai.com/blog/comment-creer-agent-ia-personnalise-support-client</guid>
       <pubDate>Thu, 23 Jul 2026 11:00:00 +0200</pubDate>
-      <description>La méthode en 7 étapes pour créer un agent IA support client qui répond sans halluciner : LLM, base de connaissances (RAG) et orchestration n8n. Comparatif des 3 approches, cas client anonymisé et le piège du chemin d'échec à concevoir en priorité.</description>
-      <author>contact@oakflowai.com (Cyril DE LA RUE)</author>
+      <description>La méthode en 7 étapes pour créer un agent IA support client qui répond sans halluciner : LLM, base de connaissances (RAG) et orchestration n8n. Comparatif des 3 approches et le piège du chemin d'échec à concevoir en priorité.</description>
+      <author>oakflowai@gmail.com (Cyril DE LA RUE)</author>
       <category>Solutions IA</category>
       <category>Support client</category>
       <category>Agent IA</category>
-    </item>
-
-    <item>
-      <title>Combien coûte une automatisation n8n pour une PME ? (2026)</title>
-      <link>https://www.oakflowai.com/blog/combien-coute-automatisation-n8n-pme</link>
-      <guid isPermaLink="true">https://www.oakflowai.com/blog/combien-coute-automatisation-n8n-pme</guid>
-      <pubDate>Thu, 23 Jul 2026 10:00:00 +0200</pubDate>
-      <description>Les vraies fourchettes de prix d'une automatisation n8n, poste par poste : de 800€ pour une automatisation simple à 30 000€+ pour un assistant vocal IA. Méthode de chiffrage, coûts d'API cachés et erreurs de budget à éviter.</description>
-      <author>contact@oakflowai.com (Cyril DE LA RUE)</author>
-      <category>Tarifs</category>
-      <category>n8n</category>
-      <category>Automatisation</category>
-    </item>
-
-    <item>
-      <title>How to Integrate OpenAI API with n8n: A Guide for SMEs (2026)</title>
-      <link>https://www.oakflowai.com/blog/how-to-integrate-openai-api-with-n8n</link>
-      <guid isPermaLink="true">https://www.oakflowai.com/blog/how-to-integrate-openai-api-with-n8n</guid>
-      <pubDate>Thu, 16 Jul 2026 10:00:00 +0200</pubDate>
-      <description>Step-by-step guide to integrate the OpenAI API with n8n: API key setup, OpenAI node configuration, prompt management, and best practices to keep your token budget under control. Written for SMEs.</description>
-      <author>contact@oakflowai.com (Cyril DE LA RUE)</author>
-      <category>Tutorial</category>
-      <category>n8n</category>
-      <category>OpenAI</category>
-    </item>
-
-    <item>
-      <title>Automatisation du suivi des covenants bancaires : le guide n8n + IA (2026)</title>
-      <link>https://www.oakflowai.com/blog/automatisation-suivi-covenants</link>
-      <guid isPermaLink="true">https://www.oakflowai.com/blog/automatisation-suivi-covenants</guid>
-      <pubDate>Thu, 16 Jul 2026 09:00:00 +0200</pubDate>
-      <description>Automatisation du suivi des covenants bancaires : workflow n8n + IA pour calculer vos ratios (levier, DSCR, gearing), détecter les risques de breach en avance et pré-remplir vos certificats de conformité.</description>
-      <author>contact@oakflowai.com (Cyril DE LA RUE)</author>
-      <category>Automatisation</category>
-      <category>Finance</category>
-      <category>n8n</category>
     </item>
 
     <item>
@@ -82,7 +46,7 @@
       <guid isPermaLink="true">https://www.oakflowai.com/blog/claude-code-thinking-mode</guid>
       <pubDate>Fri, 03 Jul 2026 09:00:00 +0200</pubDate>
       <description>Guide des deux modes de Claude Code : le thinking mode (think, ultrathink) pour un raisonnement plus profond, et le plan mode pour valider un plan avant toute modification. Exemples et retour d'expérience.</description>
-      <author>contact@oakflowai.com (Cyril DE LA RUE)</author>
+      <author>oakflowai@gmail.com (Cyril DE LA RUE)</author>
       <category>Tutoriel</category>
       <category>Claude Code</category>
       <category>IA PME</category>
@@ -94,7 +58,7 @@
       <guid isPermaLink="true">https://www.oakflowai.com/blog/claude-code-skill-guide</guid>
       <pubDate>Thu, 02 Jul 2026 10:00:00 +0200</pubDate>
       <description>Découvrez comment créer et configurer vos compétences personnalisées (skill.md) dans Claude Code. Tutoriel pas à pas avec exemples pratiques pour booster vos agents.</description>
-      <author>contact@oakflowai.com (Cyril DE LA RUE)</author>
+      <author>oakflowai@gmail.com (Cyril DE LA RUE)</author>
       <category>Tutoriel</category>
       <category>Claude Code</category>
       <category>IA PME</category>
@@ -106,69 +70,9 @@
       <guid isPermaLink="true">https://www.oakflowai.com/blog/claude-code-installation-guide</guid>
       <pubDate>Thu, 02 Jul 2026 09:00:00 +0200</pubDate>
       <description>Guide pas-à-pas pour installer Claude Code, la CLI d'Anthropic : prérequis Node.js, clé API, commandes terminal. Plus notre retour d'expérience en entreprise.</description>
-      <author>contact@oakflowai.com (Cyril DE LA RUE)</author>
+      <author>oakflowai@gmail.com (Cyril DE LA RUE)</author>
       <category>Tutoriel</category>
       <category>Claude Code</category>
-      <category>IA PME</category>
-    </item>
-
-    <item>
-      <title>Installer n8n sur son serveur : self-hosted vs cloud (2026)</title>
-      <link>https://www.oakflowai.com/blog/guide-configuration-serveur-n8n</link>
-      <guid isPermaLink="true">https://www.oakflowai.com/blog/guide-configuration-serveur-n8n</guid>
-      <pubDate>Thu, 02 Jul 2026 08:00:00 +0200</pubDate>
-      <description>Guide 2026 pour déployer n8n sur votre propre serveur : Cloud vs self-hosted, installation Docker sur un VPS, sécurité RGPD et Queue Mode pour la performance.</description>
-      <author>contact@oakflowai.com (Cyril DE LA RUE)</author>
-      <category>Tutoriel</category>
-      <category>n8n</category>
-      <category>RGPD</category>
-    </item>
-
-    <item>
-      <title>Oakflow AI OS : l'assistante de direction IA des PME (beta)</title>
-      <link>https://www.oakflowai.com/blog/oakflow-ai-os-beta</link>
-      <guid isPermaLink="true">https://www.oakflowai.com/blog/oakflow-ai-os-beta</guid>
-      <pubDate>Sat, 13 Jun 2026 12:00:00 +0200</pubDate>
-      <description>Oakflow AI OS ouvre sa beta le 16 juin : 8 agents IA pour libérer les dirigeants de PME des tâches d'organisation. 10 places, 30 jours, sans carte bancaire.</description>
-      <author>contact@oakflowai.com (Cyril DE LA RUE)</author>
-      <category>Produit</category>
-      <category>Agents IA</category>
-      <category>IA PME</category>
-    </item>
-
-    <item>
-      <title>Souveraineté IA : et si votre fournisseur coupait l'accès ?</title>
-      <link>https://www.oakflowai.com/blog/souverainete-ia-pme-multi-modeles</link>
-      <guid isPermaLink="true">https://www.oakflowai.com/blog/souverainete-ia-pme-multi-modeles</guid>
-      <pubDate>Sat, 13 Jun 2026 11:00:00 +0200</pubDate>
-      <description>Une directive US a coupé l'accès à des modèles d'IA hors USA. Pourquoi votre PME a besoin d'une architecture multi-modèles et self-hosted avec n8n.</description>
-      <author>contact@oakflowai.com (Cyril DE LA RUE)</author>
-      <category>Stratégie</category>
-      <category>Souveraineté</category>
-      <category>IA PME</category>
-    </item>
-
-    <item>
-      <title>AI Act 2026 : le guide de conformité pour les PME</title>
-      <link>https://www.oakflowai.com/blog/ai-act-2026-conformite-pme</link>
-      <guid isPermaLink="true">https://www.oakflowai.com/blog/ai-act-2026-conformite-pme</guid>
-      <pubDate>Sat, 13 Jun 2026 10:00:00 +0200</pubDate>
-      <description>Calendrier, obligations et checklist AI Act pour les PME : AI literacy, transparence, haut risque. Ce qu'il faut faire avant le 2 août 2026.</description>
-      <author>contact@oakflowai.com (Cyril DE LA RUE)</author>
-      <category>Gouvernance</category>
-      <category>AI Act</category>
-      <category>IA PME</category>
-    </item>
-
-    <item>
-      <title>Agents IA pour PME : 5 cas déployables en 2026 (n8n)</title>
-      <link>https://www.oakflowai.com/blog/agents-ia-autonomes-pme-2026</link>
-      <guid isPermaLink="true">https://www.oakflowai.com/blog/agents-ia-autonomes-pme-2026</guid>
-      <pubDate>Sat, 13 Jun 2026 09:00:00 +0200</pubDate>
-      <description>5 agents IA autonomes déployables en PME avec n8n : relance d'impayés, qualification de leads, support, devis, veille. Cas concrets, ROI et pièges.</description>
-      <author>contact@oakflowai.com (Cyril DE LA RUE)</author>
-      <category>Agents IA</category>
-      <category>n8n</category>
       <category>IA PME</category>
     </item>
 
@@ -178,7 +82,7 @@
       <guid isPermaLink="true">https://www.oakflowai.com/blog/e-reporting-plateforme-agreee-2026</guid>
       <pubDate>Sat, 13 Jun 2026 08:00:00 +0200</pubDate>
       <description>e-reporting, Plateforme Agréée, formats Factur-X : ce que la réforme 2026 exige, et comment combler les trous de votre logiciel avec n8n.</description>
-      <author>contact@oakflowai.com (Cyril DE LA RUE)</author>
+      <author>oakflowai@gmail.com (Cyril DE LA RUE)</author>
       <category>Comptabilité</category>
       <category>Facture électronique</category>
       <category>IA PME</category>
@@ -189,130 +93,44 @@
       <link>https://www.oakflowai.com/blog/n8n-pennylane-automatisation-facture-electronique</link>
       <guid isPermaLink="true">https://www.oakflowai.com/blog/n8n-pennylane-automatisation-facture-electronique</guid>
       <pubDate>Mon, 01 Jun 2026 09:00:00 +0200</pubDate>
-      <description>Connectez n8n à l'API Pennylane et automatisez votre comptabilité avant la réforme facture électronique de septembre 2026. 5 workflows concrets, ROI mesuré, guide pas à pas.</description>
-      <author>contact@oakflowai.com (Cyril DE LA RUE)</author>
+      <description>Connectez n8n à l'API Pennylane et automatisez votre comptabilité avant la réforme facture électronique de septembre 2026. 5 workflows détaillés, guide pas à pas.</description>
+      <author>oakflowai@gmail.com (Cyril DE LA RUE)</author>
       <category>Comptabilité</category>
       <category>n8n</category>
       <category>Pennylane</category>
     </item>
 
     <item>
-      <title>Shadow IA en PME : ce que vos salariés utilisent à votre insu (2026)</title>
-      <link>https://www.oakflowai.com/blog/shadow-ia-pme</link>
-      <guid isPermaLink="true">https://www.oakflowai.com/blog/shadow-ia-pme</guid>
-      <pubDate>Fri, 01 May 2026 09:00:00 +0200</pubDate>
-      <description>27% des salariés utilisent l'IA chaque jour, 16% des dirigeants seulement. Risques RGPD, fuite de données, AI Act : guide pour cadrer le Shadow IA en PME française.</description>
-      <author>contact@oakflowai.com (Cyril DE LA RUE)</author>
-      <category>Stratégie</category>
-      <category>Gouvernance</category>
-      <category>IA PME</category>
-    </item>
-
-    <item>
-      <title>Relance impayés IA : -30 à -50% du DSO (cas client réel · 2026)</title>
+      <title>Relance d'impayés avec l'IA : la méthode en 4 étapes</title>
       <link>https://www.oakflowai.com/blog/relance-impayes-ia</link>
       <guid isPermaLink="true">https://www.oakflowai.com/blog/relance-impayes-ia</guid>
       <pubDate>Fri, 01 May 2026 09:00:00 +0200</pubDate>
-      <description>Workflow IA pour relancer les factures impayées : -30 à -50% du DSO en 4 mois. Architecture n8n + Pennylane + GPT, prompts personnalisés, cas client chiffré.</description>
-      <author>contact@oakflowai.com (Cyril DE LA RUE)</author>
-      <category>Cas client</category>
+      <description>La séquence en 4 étapes, l'architecture n8n + Pennylane, le prompt à copier et les 5 pièges à éviter.</description>
+      <author>oakflowai@gmail.com (Cyril DE LA RUE)</author>
+      <category>Méthode</category>
       <category>Comptabilité</category>
       <category>IA PME</category>
     </item>
 
     <item>
-      <title>Tri de mails IA : 5 à 10h/semaine économisées (workflow n8n + GPT)</title>
+      <title>Trier ses mails avec l'IA : le guide pas à pas (n8n + GPT)</title>
       <link>https://www.oakflowai.com/blog/tri-mails-ia</link>
       <guid isPermaLink="true">https://www.oakflowai.com/blog/tri-mails-ia</guid>
       <pubDate>Fri, 01 May 2026 09:00:00 +0200</pubDate>
-      <description>Workflow n8n + GPT-4o pour trier, classer et pré-rédiger ses emails automatiquement. Setup 4 jours, 30€/mois, ROI mesuré sur 12 PME. Guide pas à pas.</description>
-      <author>contact@oakflowai.com (Cyril DE LA RUE)</author>
+      <description>Workflow n8n + GPT-4o pour trier, classer et pré-rédiger ses emails automatiquement. Les 5 étapes, le prompt à copier et les règles RGPD.</description>
+      <author>oakflowai@gmail.com (Cyril DE LA RUE)</author>
       <category>Tutoriel</category>
       <category>n8n</category>
       <category>IA PME</category>
     </item>
 
     <item>
-      <title>5 processus à automatiser dans une PME en 2026 (avec ROI chiffré)</title>
-      <link>https://www.oakflowai.com/blog/5-processus-automatiser</link>
-      <guid isPermaLink="true">https://www.oakflowai.com/blog/5-processus-automatiser</guid>
-      <pubDate>Fri, 01 May 2026 09:00:00 +0200</pubDate>
-      <description>74% des PME françaises n'ont aucun processus automatisé en 2026. Voici 5 cas concrets — tri mails, qualification leads, relance impayés, génération devis, FAQ support — avec ROI mesuré sur le terrain.</description>
-      <author>contact@oakflowai.com (Cyril DE LA RUE)</author>
-      <category>Automatisation</category>
-      <category>IA PME</category>
-      <category>ROI</category>
-    </item>
-
-    <item>
-      <title>Former son équipe à l'IA : guide PME 2026 (Shadow IA inclus)</title>
-      <link>https://www.oakflowai.com/blog/formation-equipe-ia</link>
-      <guid isPermaLink="true">https://www.oakflowai.com/blog/formation-equipe-ia</guid>
-      <pubDate>Fri, 01 May 2026 09:00:00 +0200</pubDate>
-      <description>27% des salariés utilisent déjà l'IA quotidiennement, seulement 16% des dirigeants. Le décalage crée du Shadow IA et des risques RGPD. Programme de formation IA en 4 semaines pour PME, avec gouvernance et conformité AI Act.</description>
-      <author>contact@oakflowai.com (Cyril DE LA RUE)</author>
-      <category>Formation IA</category>
-      <category>IA PME</category>
-      <category>Gouvernance</category>
-    </item>
-
-    <item>
-      <title>CRM IA pour PME : 7 problèmes concrets qu'il résout (2026)</title>
-      <link>https://www.oakflowai.com/blog/crm-ia-pme</link>
-      <guid isPermaLink="true">https://www.oakflowai.com/blog/crm-ia-pme</guid>
-      <pubDate>Thu, 02 Apr 2026 09:00:00 +0200</pubDate>
-      <description>CRM IA pour PME : quels problèmes résout-il vraiment ? Saisie manuelle, leads non qualifiés, relances oubliées… 7 cas réels et notre retour après 40+ déploiements.</description>
-      <author>contact@oakflowai.com (Cyril DE LA RUE)</author>
-      <category>CRM</category>
-      <category>Automatisation</category>
-      <category>IA PME</category>
-    </item>
-
-    <item>
-      <title>ROI de l'automatisation IA pour les PME : chiffres réels 2026</title>
-      <link>https://www.oakflowai.com/blog/roi-automatisation</link>
-      <guid isPermaLink="true">https://www.oakflowai.com/blog/roi-automatisation</guid>
-      <pubDate>Wed, 01 Apr 2026 09:00:00 +0200</pubDate>
-      <description>Quel ROI espérer de l'automatisation IA en PME ? Données réelles sur 40+ projets : économies de temps, réduction d'erreurs, délai de retour sur investissement. Calculez votre ROI.</description>
-      <author>contact@oakflowai.com (Cyril DE LA RUE)</author>
-      <category>ROI</category>
-      <category>Automatisation</category>
-      <category>IA PME</category>
-    </item>
-
-    <item>
-      <title>n8n ou Make ? Comparatif complet avec Zapier pour PME françaises (2026)</title>
-      <link>https://www.oakflowai.com/blog/n8n-vs-zapier-vs-make</link>
-      <guid isPermaLink="true">https://www.oakflowai.com/blog/n8n-vs-zapier-vs-make</guid>
-      <pubDate>Wed, 01 Apr 2026 08:00:00 +0200</pubDate>
-      <description>n8n ou Make : lequel choisir pour votre PME ? Comparatif complet n8n vs Make vs Zapier — prix réels, RGPD, intégration IA. Notre verdict après 40+ déploiements.</description>
-      <author>contact@oakflowai.com (Cyril DE LA RUE)</author>
-      <category>n8n</category>
-      <category>Make</category>
-      <category>Zapier</category>
-      <category>Comparatif</category>
-    </item>
-
-    <item>
-      <title>Automatiser la prospection commerciale B2B avec n8n — Guide PME 2026</title>
-      <link>https://www.oakflowai.com/blog/automatiser-prospection-commerciale</link>
-      <guid isPermaLink="true">https://www.oakflowai.com/blog/automatiser-prospection-commerciale</guid>
-      <pubDate>Sat, 07 Mar 2026 09:00:00 +0100</pubDate>
-      <description>Comment automatiser votre prospection commerciale en PME avec n8n : scraping LinkedIn, enrichissement, scoring et prise de RDV automatique. ROI mesuré.</description>
-      <author>contact@oakflowai.com (Cyril DE LA RUE)</author>
-      <category>Prospection</category>
-      <category>n8n</category>
-      <category>LinkedIn</category>
-      <category>Automatisation</category>
-    </item>
-
-    <item>
-      <title>IA et comptabilité : -82% d'erreurs de saisie sur les factures PME</title>
+      <title>IA et comptabilité : automatiser la saisie des factures en PME</title>
       <link>https://www.oakflowai.com/blog/automatiser-comptabilite</link>
       <guid isPermaLink="true">https://www.oakflowai.com/blog/automatiser-comptabilite</guid>
       <pubDate>Sat, 07 Mar 2026 08:00:00 +0100</pubDate>
-      <description>Comment l'intelligence artificielle automatise la comptabilité PME : saisie de factures, relances, écritures. Cas client : -82% d'erreurs, 8h/semaine économisées. Méthode, outils et conformité RGPD.</description>
-      <author>contact@oakflowai.com (Cyril DE LA RUE)</author>
+      <description>Comment l'intelligence artificielle automatise la comptabilité PME : saisie de factures, relances, écritures. Méthode étape par étape, outils et conformité RGPD.</description>
+      <author>oakflowai@gmail.com (Cyril DE LA RUE)</author>
       <category>Comptabilité</category>
       <category>Factures</category>
       <category>n8n</category>

@@ -10,8 +10,8 @@
         gtag('js', new Date());
         gtag('consent', 'default', { 'analytics_storage': 'denied' });
     </script>
-    <title>Tri de mails IA : gagner 5 à 10h par semaine</title>
-    <meta name="description" content="Workflow n8n + GPT-4o pour trier, classer et pré-rédiger ses emails automatiquement. Setup 4 jours, 30€/mois, ROI mesuré sur 12 PME. Guide pas à pas." />
+    <title>Trier ses mails avec l'IA : le guide pas à pas</title>
+    <meta name="description" content="Workflow n8n + GPT-4o pour trier, classer et pré-rédiger ses emails automatiquement. Les 5 étapes, le prompt à copier et les règles RGPD." />
     <meta name="author" content="Cyril DE LA RUE" />
     <meta name="last-modified" content="2026-05-01" />
     <link rel="canonical" href="https://www.oakflowai.com/blog/tri-mails-ia" />
@@ -20,8 +20,8 @@
 
     <meta property="og:type" content="article" />
     <meta property="og:url" content="https://www.oakflowai.com/blog/tri-mails-ia" />
-    <meta property="og:title" content="Tri de mails IA : 5 à 10h/semaine économisées (workflow n8n + GPT)" />
-    <meta property="og:description" content="Workflow n8n + GPT-4o pour trier, classer et pré-rédiger ses emails automatiquement. Setup 4 jours, 30€/mois, ROI mesuré sur 12 PME. Guide pas à pas." />
+    <meta property="og:title" content="Trier ses mails avec l'IA : le guide pas à pas (n8n + GPT)" />
+    <meta property="og:description" content="Workflow n8n + GPT-4o pour trier, classer et pré-rédiger ses emails automatiquement. Les 5 étapes, le prompt à copier et les règles RGPD." />
     <meta property="og:image" content="https://www.oakflowai.com/og-image.png" />
     <meta property="og:locale" content="fr_FR" />
 
@@ -32,8 +32,8 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "@id": "https://www.oakflowai.com/blog/tri-mails-ia#article",
-      "headline": "Tri de mails IA : 5 à 10h/semaine économisées (workflow n8n + GPT)",
-      "description": "Comment trier et pré-rédiger ses emails automatiquement avec n8n et GPT-4o. Architecture, ROI mesuré sur 12 déploiements PME, setup en 4 jours pour 30€/mois.",
+      "headline": "Trier ses mails avec l'IA : le guide pas à pas (n8n + GPT)",
+      "description": "Comment trier et pré-rédiger ses emails automatiquement avec n8n et GPT-4o. Architecture, 5 étapes, prompt à copier et règles RGPD.",
       "datePublished": "2026-05-01",
       "dateModified": "2026-05-01",
       "author": {"@type": "Person", "name": "Cyril DE LA RUE", "url": "https://www.linkedin.com/in/de-la-rue/"},
@@ -51,7 +51,7 @@
       "@type": "FAQPage",
       "mainEntity": [
         {"@type": "Question", "name": "Combien de temps fait-on gagner avec un tri de mails IA ?",
-         "acceptedAnswer": {"@type": "Answer", "text": "En moyenne 5 à 10 heures par semaine et par collaborateur, selon le volume entrant. Sur les 12 déploiements PME que nous avons mesurés en 2026, le gain médian est de 7,5h/semaine pour un commercial, 4h pour un assistant administratif, et jusqu'à 12h pour un service client niveau 1. Le ROI est atteint en moins de 4 semaines."}},
+         "acceptedAnswer": {"@type": "Answer", "text": "Cela dépend du nombre de mails reçus et de la part de demandes répétitives. Chronométrez votre tri pendant une semaine, puis refaites la mesure un mois après la mise en place : c'est le seul chiffre qui vaut pour vous."}},
         {"@type": "Question", "name": "Quel coût pour automatiser le tri de mails avec n8n et GPT ?",
          "acceptedAnswer": {"@type": "Answer", "text": "Entre 25 et 80€ par mois pour une PME : n8n self-hosted sur VPS OVH (~10€/mois) + API GPT-4o-mini (5 à 30€/mois selon volume) + connecteur Gmail/Outlook (gratuit). Le setup initial demande 3 à 5 jours de mise en place pour un workflow complet : classification, étiquetage, réponse pré-rédigée."}},
         {"@type": "Question", "name": "Le tri de mails IA est-il conforme RGPD ?",
@@ -141,9 +141,7 @@
         <a href="/" class="nav-logo"><img src="/logo-oakflow-v2.webp" alt="Oakflow AI" class="logo-img" width="48" height="48" /></a>
         <ul class="nav-links">
             <li><a href="/solutions-ia-entreprise">Solutions&nbsp;IA</a></li>
-            <li><a href="/automatisation-n8n">Automatisation&nbsp;n8n</a></li>
             <li><a href="/votre-expert">Expert&nbsp;IA</a></li>
-            <li><a href="/#usecases">Cas&nbsp;d'usage</a></li>
             <li><a href="/#pricing">Tarifs</a></li>
             <li><a href="/blog">Blog</a></li>
         </ul>
@@ -154,9 +152,7 @@
     <div class="mobile-menu" id="mobileMenu">
         <nav class="mobile-menu-nav">
             <a href="/solutions-ia-entreprise" class="mobile-menu-link">Solutions IA</a>
-            <a href="/automatisation-n8n" class="mobile-menu-link">Automatisation n8n</a>
             <a href="/votre-expert" class="mobile-menu-link">Expert IA</a>
-            <a href="/#usecases" class="mobile-menu-link">Cas d'usage</a>
             <a href="/#pricing" class="mobile-menu-link">Tarifs</a>
             <a href="/blog" class="mobile-menu-link">Blog</a>
         </nav>
@@ -176,9 +172,9 @@
             </div>
         </div>
 
-        <h1 itemprop="headline">Tri de mails IA : 5 à 10h/semaine économisées (workflow n8n + GPT)</h1>
+        <h1 itemprop="headline">Trier ses mails avec l'IA : le guide pas à pas (n8n + GPT)</h1>
 
-        <p class="article-intro">Un commercial passe en moyenne <strong>2h par jour dans sa boîte mail</strong>. Un assistant administratif, jusqu'à 3h. Avec un workflow n8n + GPT-4o-mini bien configuré, on peut <strong>récupérer 5 à 10 heures par semaine et par collaborateur</strong> - pour 30€/mois et 4 jours de mise en place. Voici l'architecture exacte que nous déployons en PME, ROI inclus.</p>
+        <p class="article-intro">Trier, étiqueter, répondre toujours aux mêmes questions : une bonne partie du temps passé dans une boîte mail suit des règles simples. Un workflow n8n relié à un modèle d'IA peut classer les messages et préparer les réponses, que vous validez avant envoi. Voici l'architecture, étape par étape.</p>
 
         <div class="article-toc">
             <strong>Sommaire</strong>
@@ -187,7 +183,6 @@
                 <li><a href="#architecture">Architecture du workflow (n8n + Gmail + GPT)</a></li>
                 <li><a href="#etapes">Les 5 étapes du workflow détaillées</a></li>
                 <li><a href="#prompt">Le prompt système complet (à copier-coller)</a></li>
-                <li><a href="#roi">ROI mesuré sur 12 PME</a></li>
                 <li><a href="#rgpd">Conformité RGPD et données sensibles</a></li>
                 <li><a href="#faq">FAQ</a></li>
             </ol>
@@ -195,23 +190,18 @@
 
         <h2 id="contexte">Pourquoi le tri de mails est le 1er chantier d'automatisation</h2>
 
-        <p>Sur nos 40+ déploiements PME, le tri de mails est <strong>systématiquement le 1er processus à automatiser</strong>. Trois raisons :</p>
+        <p>Le tri de mails est souvent <strong>le bon premier processus à automatiser</strong>. Trois raisons :</p>
 
         <ol>
             <li><strong>Volume universel</strong> : tout collaborateur a une boîte mail, peu importe le métier.</li>
-            <li><strong>ROI immédiat et mesurable</strong> : dès la première semaine, le temps gagné est sensible et chiffrable.</li>
+            <li><strong>Résultat facile à mesurer</strong> : chronométrez votre tri pendant une semaine avant, puis une semaine après.</li>
             <li><strong>Risque faible</strong> : un humain valide toujours avant envoi sur les cas standards. Pas d'envoi automatique sans contrôle.</li>
         </ol>
 
-        <div class="result-grid">
-            <div class="result-card"><span class="result-val">7,5h</span><span class="result-lbl">gain médian/sem<br>par commercial</span></div>
-            <div class="result-card"><span class="result-val">30€</span><span class="result-lbl">coût moyen<br>mensuel</span></div>
-            <div class="result-card"><span class="result-val">4 jours</span><span class="result-lbl">setup<br>en moyenne</span></div>
-        </div>
 
         <h2 id="architecture">Architecture du workflow (n8n + Gmail + GPT)</h2>
 
-        <p>L'architecture canonique repose sur 5 briques connectées via n8n. Aucune ne nécessite de code - tout passe par les nodes natifs n8n. Pour le détail de la connexion à l'API OpenAI (clé, node, paramètres), suivez notre <a href="/blog/how-to-integrate-openai-api-with-n8n">guide d'intégration de l'API OpenAI dans n8n (EN)</a>.</p>
+        <p>L'architecture canonique repose sur 5 briques connectées via n8n. Aucune ne nécessite de code - tout passe par les nodes natifs n8n. Pour le détail de la connexion à l'API OpenAI (clé, node, paramètres), voyez notre page <a href="/automatisation-n8n/integration/openai-gpt4">n8n et OpenAI</a>.</p>
 
         <div class="verdict-box">
             <h3>Stack technique du workflow</h3>
@@ -238,7 +228,7 @@
         <div class="step-card">
             <div class="step-label">Étape 2</div>
             <h3>Pré-filtrage règles statiques</h3>
-            <p>Avant d'appeler le LLM, on applique des règles simples : email contenant "unsubscribe" → spam direct, expéditeur dans whitelist clients VIP → notification immédiate, mail répondu il y a moins de 24h sur le même thread → ignore. Ce filtrage économise 30 à 40% des appels LLM (donc le coût).</p>
+            <p>Avant d'appeler le LLM, on applique des règles simples : email contenant "unsubscribe" → spam direct, expéditeur dans whitelist clients VIP → notification immédiate, mail répondu il y a moins de 24h sur le même thread → ignore. Ce filtrage réduit le nombre d'appels au LLM, donc le coût.</p>
         </div>
 
         <div class="step-card">
@@ -260,12 +250,12 @@
         </div>
 
         <div class="info-box">
-            <p><strong>Bonus avancé :</strong> sur les emails très récurrents (ex. demande de tarif standard), on peut activer une réponse automatique sans validation après 2 semaines de calibration. Sur nos déploiements, ~15% des emails finissent par être traités sans intervention humaine, avec un taux de satisfaction client supérieur (réponse instantanée).</p>
+            <p><strong>Bonus avancé :</strong> sur les emails très récurrents (ex. demande de tarif standard), on peut activer une réponse automatique sans validation après 2 semaines de calibration. Réservez-la aux questions dont la réponse ne change jamais.</p>
         </div>
 
         <h2 id="prompt">Le prompt système complet (à copier-coller)</h2>
 
-        <p>Voici le prompt système que nous utilisons en production, à adapter selon votre activité. Il tient en moins de 250 tokens (donc coût d'appel optimal) et donne des résultats stables sur GPT-4o-mini comme sur Claude Haiku.</p>
+        <p>Voici un prompt système à adapter à votre activité. Il est court, ce qui limite le coût de chaque appel, et fonctionne avec GPT comme avec Claude.</p>
 
         <div class="verdict-box">
             <h3>Prompt système (template)</h3>
@@ -280,27 +270,11 @@
             <p>N'invente jamais d'information. Si le contenu est ambigu, mets <code>action: "escalader_humain"</code>.</p>
         </div>
 
-        <p>Ce prompt génère un JSON systématique que n8n peut router avec un node <em>Switch</em>. Pour les profils techniques, on peut ajouter une couche de "few-shot examples" propres à votre métier (3-5 exemples d'emails déjà classés) - ça améliore la précision de 5 à 10% sur les cas complexes.</p>
-
-        <h2 id="roi">ROI mesuré sur 12 PME (2026)</h2>
-
-        <p>Sur nos 12 déploiements de tri de mails IA en 2026, voici la médiane des résultats mesurés après 8 semaines de tournage :</p>
-
-        <ul>
-            <li><strong>Commercial :</strong> 7,5h gagnées/semaine (extrêmes : 4h à 12h selon volume)</li>
-            <li><strong>Assistant administratif :</strong> 4h gagnées/semaine</li>
-            <li><strong>Service client niveau 1 :</strong> jusqu'à 12h/semaine sur les profils dédiés</li>
-            <li><strong>Délai moyen de réponse aux clients :</strong> -68% (de 6h à 1h45 en moyenne)</li>
-            <li><strong>Taux de satisfaction client :</strong> +12 points (NPS mesuré avant/après)</li>
-        </ul>
-
-        <div class="info-box">
-            <p><strong>Cas client (cabinet d'avocats, 15 personnes) :</strong> 320 emails entrants/jour répartis sur 8 collaborateurs. Avant : 2h45 quotidien moyen passé sur les mails. Après workflow : 1h10 quotidien (-58%). Économie chiffrée : <strong>~135 000€/an</strong> sur le coût horaire de l'équipe, pour un investissement de 4 800€ de mise en place + 65€/mois.</p>
-        </div>
+        <p>Ce prompt génère un JSON systématique que n8n peut router avec un node <em>Switch</em>. Pour les profils techniques, on peut ajouter une couche de "few-shot examples" propres à votre métier (3-5 exemples d'emails déjà classés) - ça améliore la précision sur les cas complexes.</p>
 
         <h2 id="rgpd">Conformité RGPD et données sensibles</h2>
 
-        <p>Le sujet est sérieux : envoyer des emails à un LLM tiers, c'est faire transiter potentiellement des données personnelles ou confidentielles. Voici les 3 règles que nous appliquons systématiquement :</p>
+        <p>Le sujet est sérieux : envoyer des emails à un LLM tiers, c'est faire transiter potentiellement des données personnelles ou confidentielles. Voici les 3 règles à appliquer :</p>
 
         <ol>
             <li><strong>n8n self-hosted en France ou UE</strong> : VPS OVH, Scaleway ou Hetzner (Allemagne). Les données ne quittent pas l'UE pour l'orchestration.</li>
@@ -308,14 +282,14 @@
             <li><strong>Filtre amont sur données sensibles</strong> : on configure n8n pour <strong>ne JAMAIS envoyer au LLM</strong> les emails contenant certains motifs (numéros de sécurité sociale, IBAN complets, dossiers médicaux, données RH nominatives). Ces emails sont étiquetés "À traiter manuellement".</li>
         </ol>
 
-        <p>Pour les PME soumises à des contraintes RGPD strictes (santé, juridique, RH), nous recommandons <strong>Mistral Le Chat Pro Enterprise</strong> avec hébergement souverain français, ou un LLM open-source (Llama 3.3, Qwen) déployé sur votre propre VPS. Voir notre article <a href="/blog/n8n-vs-zapier-vs-make">n8n vs Make vs Zapier</a> pour le détail des architectures conformes.</p>
+        <p>Pour les PME soumises à des contraintes RGPD strictes (santé, juridique, RH), nous recommandons <strong>Mistral Le Chat Pro Enterprise</strong> avec hébergement souverain français, ou un LLM open-source (Llama 3.3, Qwen) déployé sur votre propre VPS.</p>
 
         <section id="faq" class="article-faq">
             <h2>FAQ - Tri de mails IA</h2>
 
             <div class="faq-item">
                 <h3>Combien de temps fait-on gagner avec un tri de mails IA ?</h3>
-                <p>En moyenne <strong>5 à 10 heures par semaine et par collaborateur</strong>, selon le volume entrant. Sur les 12 déploiements PME mesurés en 2026, le gain médian est de 7,5h/semaine pour un commercial, 4h pour un assistant administratif, et jusqu'à 12h pour un service client niveau 1. Le ROI est atteint en moins de 4 semaines.</p>
+                <p>Cela dépend du nombre de mails reçus et de la part de demandes répétitives. Chronométrez votre tri pendant une semaine, puis refaites la mesure un mois après la mise en place : c'est le seul chiffre qui vaut pour vous.</p>
             </div>
 
             <div class="faq-item">
@@ -335,24 +309,24 @@
 
             <div class="faq-item">
                 <h3>Quel niveau d'autonomie après mise en place ?</h3>
-                <p>La majorité de nos clients deviennent autonomes en <strong>2 à 4 semaines</strong> sur la maintenance courante (ajustement des prompts, ajout de nouvelles catégories, modification des règles d'étiquetage). Pour les évolutions majeures (nouveau type de réponse automatique, intégration CRM), un accompagnement ponctuel reste utile.</p>
+                <p>Avec une prise en main, vous pouvez gérer vous-même la maintenance courante (ajustement des prompts, ajout de nouvelles catégories, modification des règles d'étiquetage). Pour les évolutions majeures (nouveau type de réponse automatique, intégration CRM), un accompagnement ponctuel reste utile.</p>
             </div>
         </section>
 
         <div class="article-related">
-            <h3>🧮 5 à 10h/semaine : et chez vous, ça donne quoi ?</h3>
-            <p>Convertissez ces heures en euros : notre <a href="/tools/calculateur-roi-n8n"><strong>calculateur de ROI automatisation n8n</strong></a> estime en 30 secondes votre gain annuel selon la taille de votre équipe et votre coût horaire. Gratuit, sans email.</p>
+            <h3>Et chez vous, ça donne quoi ?</h3>
+            <p>Convertissez vos heures en euros : notre <a href="/tools/calculateur-roi-n8n"><strong>calculateur de ROI automatisation n8n</strong></a> estime en 30 secondes votre gain annuel selon la taille de votre équipe et votre coût horaire. Gratuit, sans email.</p>
         </div>
 
         <div class="article-cta">
             <h2>Vous voulez automatiser le tri de vos mails ?</h2>
-            <p>30 minutes d'audit gratuit. Nous analysons le volume et la typologie de vos emails entrants, puis nous chiffrons précisément le gain de temps réalisable et la stack adaptée à votre contexte.</p>
+            <p>30 minutes d'audit gratuit. Nous analysons le volume et la typologie de vos emails entrants, puis nous vous proposons les outils adaptés à votre contexte.</p>
             <a href="https://calendly.com/oakflowai/30min" target="_blank" rel="noopener noreferrer" class="btn-primary">Réserver mon audit gratuit →</a>
         </div>
 
         <div class="article-related">
             <h3>Aller plus loin</h3>
-            <p>Découvrez les <a href="/blog/5-processus-automatiser">5 processus à automatiser dans une PME en 2026</a>, comparez <a href="/blog/n8n-vs-zapier-vs-make">n8n vs Make vs Zapier</a>, ou lisez notre guide <a href="/blog/relance-impayes-ia">relance des impayés par IA (-30 à -50% du DSO)</a>. Pour la formation des équipes, voir <a href="/blog/formation-equipe-ia">formation IA en 4 semaines</a>. Pour l'architecture technique, découvrez notre offre d'<a href="/automatisation-n8n">automatisation n8n pour PME</a>.</p>
+            <p>Comparez <a href="/automatisation-n8n/comparatif-make-zapier">n8n, Make et Zapier</a> ou lisez notre guide <a href="/blog/relance-impayes-ia">relance des impayés par IA</a>. Pour l'architecture technique, découvrez notre offre d'<a href="/automatisation-n8n">automatisation n8n pour PME</a>.</p>
         </div>
 
         <div class="article-nav">
@@ -377,8 +351,8 @@
             </div>
             <div class="footer-col">
                 <h3>Société</h3>
-                <a href="/#about">À propos</a>
-                <a href="mailto:contact@oakflowai.com">Contact</a>
+                <a href="/#expert">À propos</a>
+                <a href="mailto:oakflowai@gmail.com">Contact</a>
                 <a href="https://www.linkedin.com/in/de-la-rue/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
                 <a href="/mentions-legales">Mentions Légales &amp; RGPD</a>
             </div>
