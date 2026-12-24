@@ -14,12 +14,12 @@
 <meta property="og:image" content="https://www.oakflowai.com/studio-oakflow/media/partage.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#020617">
-<link rel="icon" href="/studio-oakflow/media/logo.svg">
+<link rel="icon" href="/studio-oakflow/media/cube.webp">
 <link rel="preload" href="/studio-oakflow/polices/titres.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:Titres;src:url(/studio-oakflow/polices/titres.woff2) format("woff2");font-weight:100 1000;font-display:swap}
 @font-face{font-family:Texte;src:url(/studio-oakflow/polices/texte.woff2) format("woff2");font-weight:100 1000;font-display:swap}
-:root{--fond:#020617;--carte:#0a1024;--trait:#1f2942;--blanc:#f6f4ee;--gris:#a5aec2;--lampe:#ffc477;--vert:#00e5b0;--marge:clamp(20px,4.2vw,64px)}
+:root{--fond:#020617;--carte:#0a1024;--trait:#1f2942;--blanc:#f6f4ee;--gris:#a5aec2;--lampe:#ffc477;--vert:#00e5b0;--marge:max(clamp(20px,4.2vw,64px),calc((100vw - 1480px)/2))}
 *{box-sizing:border-box}main{overflow-x:clip}
 html{scroll-behavior:smooth;scroll-padding-top:88px}
 body{margin:0;background:var(--fond);color:var(--blanc);font:400 18px/1.5 Texte,system-ui,sans-serif}
@@ -29,45 +29,46 @@ p{margin:0}a{color:inherit;text-underline-offset:.2em}
 .bouton{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:3px;background:var(--vert);color:#02120e;font-weight:700;text-decoration:none;white-space:nowrap}
 .bouton:hover{background:#5cf3cf}.bouton:active{transform:translateY(1px)}
 .tete{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;gap:32px;height:72px;padding:0 var(--marge);background:linear-gradient(var(--fond) 55%,transparent)}
-.marque{display:flex;align-items:center;gap:12px;margin-right:auto;font:800 28px/1 Titres;text-decoration:none}.marque img{height:36px;width:auto}
+.marque{display:flex;align-items:center;gap:12px;margin-right:auto;font:800 28px/1 Titres;text-decoration:none}.marque img{height:50px;width:auto}
 .tete nav{display:flex;gap:28px}.tete nav a{color:var(--gris);text-decoration:none;font-size:16px;padding:10px 0}.tete nav a:hover{color:var(--blanc)}
 .tete .bouton{min-height:44px;padding:0 18px;font-size:16px}
 
 /* ouverture */
 .ouverture{height:280vh}
 .scene{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) minmax(340px,400px);gap:48px;align-items:center;padding:72px var(--marge) 0;background:radial-gradient(60% 55% at 32% 40%,rgba(255,190,110,.17),transparent 70%)}
-.pile{position:relative;height:100%;perspective:1700px}
-.calque{position:absolute;left:0;top:5%;width:min(100%,86vh);aspect-ratio:16/10;border-radius:6px;overflow:hidden;border:1px solid rgba(255,220,170,.32);background:#060a18;transform-origin:50% 50%;will-change:transform}
+.pile{position:relative;height:min(100%,940px);perspective:1700px}
+.calque{position:absolute;left:0;top:5%;width:min(88%,84vh,900px);aspect-ratio:16/10;border-radius:6px;overflow:hidden;border:1px solid rgba(255,220,170,.32);background:#060a18;transform-origin:50% 50%;will-change:transform}
 .calque img{display:block;width:100%;height:100%;object-fit:cover}
 .nom{position:absolute;left:0;top:0;opacity:0;font-size:16px;line-height:1.3;color:var(--gris);width:190px;pointer-events:none}.nom b{display:block;color:var(--blanc);font:800 27px/1 Titres}
 .accroche{position:absolute;left:0;bottom:clamp(28px,6vh,64px);max-width:760px}
-h1{font-size:clamp(56px,7.3vw,124px)}
+h1{font-size:clamp(56px,min(7.3vw,13vh),116px);text-shadow:0 2px 30px rgba(2,6,23,.7)}
 .accroche p{margin-top:16px;max-width:33em;font-size:20px}
 .fiche{position:relative;z-index:3;background:var(--carte);border:1px solid var(--trait);border-radius:6px;padding:28px}
 .fiche h2{font-size:42px}.fiche ul{list-style:none;padding:0;margin:20px 0 24px;border-top:1px solid var(--trait)}.fiche li{padding:11px 0;border-bottom:1px solid var(--trait)}
 .fiche p{color:var(--gris);margin-top:12px}.fiche .bouton{width:100%}.fiche small{display:block;margin-top:14px;font-size:15px;color:var(--gris)}
 
-section{padding:clamp(72px,10vw,150px) var(--marge) 0}
-section>h2,.titre h2{font-size:clamp(46px,5.6vw,92px);max-width:14em}
+section{padding:clamp(72px,8vw,120px) var(--marge) 0}
+section>h2,.titre h2{font-size:clamp(46px,5vw,80px);max-width:14em}
 .titre{display:grid;grid-template-columns:1.6fr 1fr;gap:40px;align-items:end}.titre p{color:var(--gris);max-width:30em}
 
 /* démos */
-.mur{display:grid;grid-template-columns:repeat(12,1fr);gap:72px 32px;margin-top:72px}
-.film{position:relative;margin:0}.film:nth-child(1){grid-column:1/5}.film:nth-child(2){grid-column:5/9}.film:nth-child(3){grid-column:9/13;align-self:end}
-.film canvas{position:absolute;inset:-34px -34px 60px;width:calc(100% + 68px);height:calc(100% - 60px);filter:blur(46px) saturate(1.3);opacity:.5;z-index:-1}
+.demos{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(28px,4vw,64px);align-items:center}
+.demos .titre{display:block}.demos .titre h2{font-size:clamp(46px,4.6vw,76px)}.demos .titre p{margin-top:20px}
+.mur{--l:min(calc((100svh - 270px)*9/16),19vw,320px);display:grid;grid-template-columns:repeat(3,var(--l));gap:clamp(18px,2vw,32px)}
+.film{position:relative;margin:0}
+.film canvas{position:absolute;inset:-20px -20px auto;width:calc(100% + 40px);height:calc(var(--l)*16/9 + 40px);filter:blur(34px) saturate(1.2);opacity:.38;z-index:-1}
 .film button{position:relative;display:block;width:100%;padding:0;border:1px solid rgba(255,255,255,.16);border-radius:6px;overflow:hidden;background:#000;cursor:pointer}
-.film video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover}.film:nth-child(3) video{aspect-ratio:16/10}
+.film video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover}
 .film button span{position:absolute;right:12px;bottom:12px;background:rgba(2,6,23,.86);color:var(--blanc);border-radius:3px;padding:9px 13px;font:600 15px/1 Texte}
-.film figcaption{margin-top:18px;color:var(--gris);font-size:16px}.film h3{font-size:32px;color:var(--blanc);margin-bottom:6px}
+.film figcaption{margin-top:18px;color:var(--gris);font-size:16px}.film h3{font-size:28px;color:var(--blanc);margin-bottom:6px}
 
 /* trente secondes */
 .bande{display:grid;grid-template-columns:8fr 6fr 11fr 7fr;gap:6px;margin-top:64px}
-.temps>div{height:clamp(170px,21vw,320px);border-radius:3px;background:var(--carte) center/cover;display:flex;align-items:end;padding:16px;font:800 clamp(24px,2.5vw,42px)/.95 Titres}
+.temps>div{height:clamp(190px,21vw,330px);border-radius:3px;background:var(--carte) center/cover;display:flex;align-items:end;padding:16px;font:800 clamp(24px,2.5vw,42px)/.95 Titres}
 .temps b{display:block;margin-top:16px;color:var(--lampe);font:800 26px/1 Titres;word-spacing:.14em}.temps p{margin-top:8px;color:var(--gris);font-size:17px;padding-right:16px}
-.articles{background:linear-gradient(135deg,#5b2a18,#c77835 60%,#f0c07a)!important}.promo{background:var(--lampe)!important;color:#1a0f02}
 
 /* offres */
-.carte{margin-top:64px}.carte .prix{font:800 1em/1 Titres;word-spacing:.06em;white-space:nowrap;color:var(--lampe);font-variant-numeric:tabular-nums}.carte ul{margin:0;padding:0;list-style:none}.gris{color:var(--gris)}
+.carte{margin-top:48px}.carte .prix{font:800 1em/1 Titres;word-spacing:.06em;white-space:nowrap;color:var(--lampe);font-variant-numeric:tabular-nums}.carte ul{margin:0;padding:0;list-style:none}.gris{color:var(--gris)}
 .ligne{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 32px;align-items:baseline;padding:26px 0;border-top:1px solid var(--trait)}
 .ligne h3{font-size:clamp(30px,3.6vw,48px)}.ligne .prix{font-size:clamp(34px,4vw,54px)}.ligne p{grid-column:1;max-width:36em;color:var(--gris)}
 .pack{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);align-items:center;margin-top:24px;padding:clamp(26px,4.4vw,56px);background:var(--lampe);color:#1a0f02;border-radius:6px}
@@ -79,17 +80,23 @@ section>h2,.titre h2{font-size:clamp(46px,5.6vw,92px);max-width:14em}
 .avalider{display:inline-block;border:1px dashed currentColor;border-radius:3px;padding:3px 9px;font:600 15px/1.3 Texte}
 
 .preuves{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:end}
-.preuves h2{font-size:clamp(46px,5.6vw,92px)}.preuves dl{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:32px}.preuves dt{font:800 clamp(54px,6.2vw,100px)/.9 Titres;color:var(--lampe)}.preuves dd{margin:10px 0 0;color:var(--gris)}
+.preuves h2{font-size:clamp(46px,5vw,80px)}.preuves dl{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:32px}.preuves dt{font:800 clamp(54px,5.4vw,84px)/.9 Titres;color:var(--lampe)}.preuves dd{margin:10px 0 0;color:var(--gris)}
 
-.questions{display:grid;grid-template-columns:1fr 1.6fr;gap:56px}.questions h2{font-size:clamp(46px,5.6vw,92px)}
+.questions{display:grid;grid-template-columns:1fr 1.6fr;gap:56px}.questions h2{font-size:clamp(46px,5vw,80px)}
 details{border-top:1px solid var(--trait)}details:last-child{border-bottom:1px solid var(--trait)}
 summary{cursor:pointer;padding:20px 0;font-size:21px;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:20px}summary::-webkit-details-marker{display:none}summary::after{content:"+";color:var(--lampe);font-weight:400}details[open] summary::after{content:"\2212"}
 details p{padding:0 40px 22px 0;color:var(--gris)}
-.fin{padding-bottom:clamp(72px,10vw,150px)}.fin h2{font-size:clamp(56px,8.6vw,146px)}.fin p{margin:24px 0 32px;color:var(--gris);max-width:32em;font-size:20px}
+.fin{padding-bottom:clamp(72px,10vw,150px)}.fin h2{font-size:clamp(56px,7vw,112px)}.fin p{margin:24px 0 32px;color:var(--gris);max-width:32em;font-size:20px}
 footer{border-top:1px solid var(--trait);padding:28px var(--marge) 40px;display:flex;flex-wrap:wrap;gap:10px 32px;color:var(--gris);font-size:16px}footer span:last-child{flex-basis:100%}
 
+@media (min-width:1800px) and (min-height:900px){
+ :root{--marge:calc((100vw - 1720px)/2)}body{font-size:20px}.tete nav a,.tete .bouton,.film figcaption{font-size:18px}
+ .scene{grid-template-columns:minmax(0,1fr) 460px}.pile{height:min(100%,1080px)}.calque{width:min(88%,1040px)}h1{font-size:136px}.accroche p{font-size:23px}.fiche{padding:36px}.fiche small{font-size:17px}
+ .mur{--l:min(calc((100svh - 290px)*9/16),385px)}section>h2,.titre h2,.preuves h2,.questions h2{font-size:92px}.demos .titre h2{font-size:84px}.temps>div{height:390px}.temps p{font-size:19px}
+}
+@media (max-width:1150px){.demos{grid-template-columns:minmax(0,1fr)}.mur{--l:min(28vw,300px)}}
 @media (max-width:900px){
- .tete nav{display:none}.tete{gap:12px}.marque{font-size:23px;gap:8px;white-space:nowrap}.marque img{height:30px}.tete .bouton{padding:0 13px;font-size:15px}
+ .tete nav{display:none}.tete{gap:12px}.marque{font-size:23px;gap:8px;white-space:nowrap}.marque img{height:40px}.tete .bouton{padding:0 13px;font-size:15px}
  .ouverture{height:auto}
  .scene{position:static;height:auto;display:block;padding-top:96px}
  .pile{height:auto;display:flex;flex-direction:column;perspective:1000px}
@@ -97,7 +104,7 @@ footer{border-top:1px solid var(--trait);padding:28px var(--marge) 40px;display:
  .plis{position:relative;height:86vw;margin-top:20px}.calque{width:88%;left:4%;top:6%}.nom{display:none}
  .fiche{margin-top:20px}
  .titre,.preuves,.questions{grid-template-columns:minmax(0,1fr);gap:24px}
- .mur{gap:56px 0;margin-top:44px}.film:nth-child(n){grid-column:1/-1}.film:nth-child(-n+2) button{width:82%}.film:nth-child(2) button{margin-left:auto}
+ .mur{--l:min(74vw,300px);margin:0 calc(-1*var(--marge));padding:24px var(--marge);overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:var(--marge);scrollbar-width:none}.film{scroll-snap-align:start}
  .bande{grid-template-columns:minmax(0,1fr);gap:32px;margin-top:44px}.temps>div{height:52vw}
  .pack,.bas{grid-template-columns:minmax(0,1fr)}.ligne{column-gap:18px}.ligne p{grid-column:1/-1}.cadres{gap:6px;justify-self:start}.cadres span{padding:6px;font-size:13px}
 }
@@ -106,7 +113,7 @@ footer{border-top:1px solid var(--trait);padding:28px var(--marge) 40px;display:
 </head>
 <body>
 <header class="tete">
-  <a class="marque" href="/studio-oakflow"><img src="/studio-oakflow/media/logo.svg" alt="">Studio Oakflow</a>
+  <a class="marque" href="/studio-oakflow"><img src="/studio-oakflow/media/cube.webp" width="183" height="200" alt="">Studio Oakflow</a>
   <nav aria-label="Sections"><a href="#demos">Démos</a><a href="#spot">Le spot</a><a href="#offres">Offres</a><a href="#questions">Questions</a><a href="/">Oakflow AI</a></nav>
   <a class="bouton" href="/?service=studio#cta">Demander une vidéo</a>
 </header>
@@ -116,16 +123,16 @@ footer{border-top:1px solid var(--trait);padding:28px var(--marge) 40px;display:
     <div class="scene">
       <div class="pile">
         <div class="plis" aria-hidden="true">
-          <div class="calque"><img src="/studio-oakflow/media/calque-son.webp" alt=""></div>
-          <div class="calque"><img src="/studio-oakflow/media/calque-ciel.webp" alt=""></div>
-          <div class="calque"><img src="/studio-oakflow/media/calque-volumes.webp" alt=""></div>
-          <div class="calque"><img src="/studio-oakflow/media/calque-lumiere.webp" alt=""></div>
-          <div class="calque"><img src="/studio-oakflow/media/calque-image.webp" alt=""></div>
-          <div class="nom"><b>Le son</b>calé sur chaque image</div>
-          <div class="nom"><b>La vue du ciel</b>photo aérienne IGN</div>
-          <div class="nom"><b>Votre quartier</b>immeubles à la bonne hauteur</div>
-          <div class="nom"><b>La lumière</b>à l'heure que vous voulez</div>
-          <div class="nom"><b>L'image</b>ce que voient vos clients</div>
+          <div class="calque"><img src="/studio-oakflow/media/vue-rue.webp" alt=""></div>
+          <div class="calque"><img src="/studio-oakflow/media/vue-clichy.webp" alt=""></div>
+          <div class="calque"><img src="/studio-oakflow/media/vue-paris.webp" alt=""></div>
+          <div class="calque"><img src="/studio-oakflow/media/vue-europe.webp" alt=""></div>
+          <div class="calque"><img src="/studio-oakflow/media/vue-espace.webp" alt=""></div>
+          <div class="nom"><b>Votre rue</b>puis votre vitrine</div>
+          <div class="nom"><b>Clichy</b>photo aérienne IGN</div>
+          <div class="nom"><b>Paris</b>photo aérienne IGN</div>
+          <div class="nom"><b>L'Europe la nuit</b>lumières vues par la NASA</div>
+          <div class="nom"><b>L'espace</b>à 25 000 km, vue de la NASA</div>
         </div>
         <div class="accroche">
           <h1>De l'espace à votre vitrine.</h1>
@@ -142,12 +149,12 @@ footer{border-top:1px solid var(--trait);padding:28px var(--marge) 40px;display:
     </div>
   </div>
 
-  <section id="demos">
+  <section id="demos" class="demos">
     <div class="titre"><h2>Regardez avant de m'appeler.</h2><p>Trois films de démonstration. Touchez une vidéo pour la lancer, avec le son quand il y en a un.</p></div>
     <div class="mur">
       <figure class="film"><canvas width="18" height="32" aria-hidden="true"></canvas><button type="button"><video src="/studio-oakflow/media/descente.mp4" poster="/studio-oakflow/media/descente.webp" muted loop playsinline preload="none" data-son></video><span>Lire</span></button><figcaption><h3>La descente</h3>De l'espace au trottoir en 8 secondes, avec le son. Façade et vitrine inventées : la vôtre prend leur place.</figcaption></figure>
       <figure class="film"><canvas width="18" height="32" aria-hidden="true"></canvas><button type="button"><video src="/studio-oakflow/media/restaurant.mp4" poster="/studio-oakflow/media/restaurant.webp" muted loop playsinline preload="none" data-son></video><span>Lire</span></button><figcaption><h3>Midi moins dix</h3>16 secondes pour un plat du jour et une réservation. Restaurant inventé.</figcaption></figure>
-      <figure class="film"><canvas width="32" height="20" aria-hidden="true"></canvas><button type="button"><video src="/studio-oakflow/media/rue.mp4" poster="/studio-oakflow/media/rue.webp" muted loop playsinline preload="none"></video><span>Lire</span></button><figcaption><h3>La rue s'allume</h3>Une ambiance de fin de journée. Rue imaginaire, images générées par IA.</figcaption></figure>
+      <figure class="film"><canvas width="18" height="32" aria-hidden="true"></canvas><button type="button"><video src="/studio-oakflow/media/rue.mp4" poster="/studio-oakflow/media/rue.webp" muted loop playsinline preload="none"></video><span>Lire</span></button><figcaption><h3>La rue s'allume</h3>Une ambiance de fin de journée. Rue imaginaire, images générées par IA.</figcaption></figure>
     </div>
   </section>
 
@@ -156,8 +163,8 @@ footer{border-top:1px solid var(--trait);padding:28px var(--marge) 40px;display:
     <div class="bande">
       <div class="temps"><div style="background-image:url(/studio-oakflow/media/temps-1.webp)"></div><b>0 à 8 s</b><p>La caméra part de l'espace et descend jusqu'à votre rue.</p></div>
       <div class="temps"><div style="background-image:url(/studio-oakflow/media/temps-2.webp)"></div><b>8 à 12 s</b><p>Votre vraie façade, vitrine allumée.</p></div>
-      <div class="temps"><div class="articles">Vos articles</div><b>12 à 23 s</b><p>Quatre ou cinq produits en gros plan, avec leur prix si vous le souhaitez.</p></div>
-      <div class="temps"><div class="promo">Votre offre du mois</div><b>23 à 30 s</b><p>La promotion, l'adresse, les horaires.</p></div>
+      <div class="temps"><div style="background-image:url(/studio-oakflow/media/temps-3.webp)"></div><b>12 à 23 s</b><p>Quatre ou cinq produits en gros plan, avec leur prix si vous le souhaitez.</p></div>
+      <div class="temps"><div style="background-image:url(/studio-oakflow/media/temps-4.webp);background-position:50% 100%"></div><b>23 à 30 s</b><p>La promotion, l'adresse, les horaires.</p></div>
     </div>
   </section>
 
@@ -222,7 +229,7 @@ footer{border-top:1px solid var(--trait);padding:28px var(--marge) 40px;display:
     <a class="bouton" href="/?service=studio#cta">Demander une vidéo</a>
   </section>
 </main>
-<footer><span>Studio Oakflow, Cyril De la Rue, Clichy</span><a href="/">Oakflow AI</a><a href="/mentions-legales">Mentions légales et confidentialité</a><span>Images : NASA GIBS (VIIRS), IGN BD ORTHO et BD TOPO, Licence Ouverte 2.0.</span></footer>
+<footer><span>Studio Oakflow, Cyril De la Rue, Clichy</span><a href="/">Oakflow AI</a><a href="/mentions-legales">Mentions légales et confidentialité</a><span>Images : NASA GIBS (VIIRS), IGN BD ORTHO et BD TOPO, Licence Ouverte 2.0. La rue de l'ouverture est une image générée par IA.</span></footer>
 
 <script>
 const calme = matchMedia('(prefers-reduced-motion: reduce)'), etroit = matchMedia('(max-width:900px)');
