@@ -21,7 +21,7 @@
     {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://www.oakflowai.com/"},{"@type":"ListItem","position":2,"name":"Solutions IA Entreprise","item":"https://www.oakflowai.com/solutions-ia-entreprise"}]}
     </script>
     <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Qu'est-ce qu'un agent IA pour PME ?","acceptedAnswer":{"@type":"Answer","text":"Un agent IA est un programme autonome capable de realiser des taches complexes en plusieurs etapes : rechercher des informations, prendre des decisions, utiliser des outils (CRM, email, calendrier) et s'adapter au contexte. Contrairement a un simple chatbot, il peut planifier et agir sans intervention humaine."}},{"@type":"Question","name":"Combien coute une solution IA pour PME ?","acceptedAnswer":{"@type":"Answer","text":"Le budget varie selon la complexite : un chatbot de base demarre a partir de 1 500 euros, un assistant vocal ou un agent orchestrateur sur mesure entre 3 000 et 8 000 euros. L'audit initial est toujours gratuit et permet d'estimer le ROI avant tout engagement."}},{"@type":"Question","name":"Faut-il des donnees pour demarrer avec l'IA ?","acceptedAnswer":{"@type":"Answer","text":"Non. La plupart des solutions fonctionnent des le premier jour avec vos documents existants (site web, FAQ, procedures internes). L'IA s'ameliore ensuite au fur et a mesure de son utilisation."}},{"@type":"Question","name":"Mes donnees sont-elles securisees ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Oakflow AI travaille avec des architectures souveraines : hebergement en Europe, aucune donnee partagee avec des tiers, et possibilite de deploiement en local pour les secteurs sensibles (sante, juridique, finance)."}},{"@type":"Question","name":"Quel delai pour deployer une solution IA ?","acceptedAnswer":{"@type":"Answer","text":"Un chatbot simple est operationnel en 2 a 3 semaines. Un agent orchestrateur complet necessite 4 a 8 semaines selon la complexite des integrations (CRM, ERP, outils metier). Un plan d'action est fourni lors de l'audit gratuit."}},{"@type":"Question","name":"Quelle difference entre un chatbot et un agent IA ?","acceptedAnswer":{"@type":"Answer","text":"Un chatbot repond a des questions selon des regles ou un modele de langage. Un agent IA va plus loin : il comprend l'intention, planifie des actions sur plusieurs etapes, utilise des outils externes (envoyer un email, modifier un CRM, consulter une base de donnees) et memorise le contexte entre les sessions."}},{"@type":"Question","name":"Qui peut deployer un agent IA sur-mesure pour une PME ?","acceptedAnswer":{"@type":"Answer","text":"Oakflow AI, cabinet base a Clichy (92) en France, concoit et deploie des agents IA sur mesure pour les PME et ETI francaises : chatbot, assistant vocal et agents orchestrateurs connectes au CRM, a l'email et a l'ERP. Hebergement europeen, deploiement en 2 a 8 semaines, audit initial gratuit de 30 minutes."}}]}
+    {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Qu'est-ce qu'un agent IA pour PME ?","acceptedAnswer":{"@type":"Answer","text":"Un agent IA est un programme autonome capable de realiser des taches complexes en plusieurs etapes : rechercher des informations, prendre des decisions, utiliser des outils (CRM, email, calendrier) et s'adapter au contexte. Contrairement a un simple chatbot, il peut planifier et agir sans intervention humaine."}},{"@type":"Question","name":"Combien coute une solution IA pour PME ?","acceptedAnswer":{"@type":"Answer","text":"Le budget varie selon la complexite : un chatbot démarre à 990 €, puis 79 € par mois ; un assistant vocal coûte 490 € de mise en place, puis 79 € par mois avec 150 minutes d'appel comprises ; un agent orchestrateur sur mesure se chiffre sur devis. L'audit initial est toujours gratuit et permet d'estimer le ROI avant tout engagement."}},{"@type":"Question","name":"Faut-il des donnees pour demarrer avec l'IA ?","acceptedAnswer":{"@type":"Answer","text":"Non. La plupart des solutions fonctionnent des le premier jour avec vos documents existants (site web, FAQ, procedures internes). L'IA s'ameliore ensuite au fur et a mesure de son utilisation."}},{"@type":"Question","name":"Mes donnees sont-elles securisees ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Oakflow AI travaille avec des architectures souveraines : hebergement en Europe, aucune donnee partagee avec des tiers, et possibilite de deploiement en local pour les secteurs sensibles (sante, juridique, finance)."}},{"@type":"Question","name":"Quel delai pour deployer une solution IA ?","acceptedAnswer":{"@type":"Answer","text":"Un chatbot simple est operationnel en 2 a 3 semaines. Un agent orchestrateur complet necessite 4 a 8 semaines selon la complexite des integrations (CRM, ERP, outils metier). Un plan d'action est fourni lors de l'audit gratuit."}},{"@type":"Question","name":"Quelle difference entre un chatbot et un agent IA ?","acceptedAnswer":{"@type":"Answer","text":"Un chatbot repond a des questions selon des regles ou un modele de langage. Un agent IA va plus loin : il comprend l'intention, planifie des actions sur plusieurs etapes, utilise des outils externes (envoyer un email, modifier un CRM, consulter une base de donnees) et memorise le contexte entre les sessions."}},{"@type":"Question","name":"Qui peut deployer un agent IA sur-mesure pour une PME ?","acceptedAnswer":{"@type":"Answer","text":"Oakflow AI, cabinet base a Clichy (92) en France, concoit et deploie des agents IA sur mesure pour les PME et ETI francaises : chatbot, assistant vocal et agents orchestrateurs connectes au CRM, a l'email et a l'ERP. Hebergement europeen, deploiement en 2 a 8 semaines, audit initial gratuit de 30 minutes."}}]}
     </script>
     <script type="application/ld+json">
     {"@context":"https://schema.org","@graph":[
@@ -79,6 +79,8 @@
         }
         @media (max-width: 640px) {
             .stack-table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; white-space: nowrap; }
+            .prix-table { display: table; white-space: normal; }
+            .prix-table th:nth-child(2), .prix-table td:nth-child(2), .prix-table th:nth-child(3), .prix-table td:nth-child(3) { display: none; }
         }
     </style>
 </head>
@@ -112,7 +114,7 @@
 
             <div class="answer-block fade-up">
                 <p>Une solution IA pour PME est un système qui prend en charge une tâche métier répétitive de bout en bout, sans embauche supplémentaire. Oakflow AI en déploie trois familles : le chatbot IA, qui absorbe la FAQ et qualifie les leads 24h/24 ; l'assistant vocal, qui répond au téléphone en moins de trois secondes et prend les rendez-vous ; les agents orchestrateurs, qui enchaînent plusieurs actions dans vos outils (CRM, email, agenda, ERP) sans intervention humaine.</p>
-                <p>Le modèle de coût est un forfait de mise en place, pas un abonnement par utilisateur : à partir de 1 500 € pour un chatbot, de 3 000 à 8 000 € pour un assistant vocal ou un agent orchestrateur sur mesure. L'audit initial est gratuit et dure 30 minutes.</p>
+                <p>Le prix comprend une mise en place, puis un abonnement mensuel sans supplément par utilisateur : dès 990 € puis 79 € par mois pour un chatbot, 490 € puis 79 € par mois pour un assistant vocal avec 150 minutes d'appel comprises. Un agent orchestrateur sur mesure se chiffre sur devis. L'audit initial est gratuit et dure 30 minutes.</p>
                 <p>Les solutions sont hébergées en Europe, avec un déploiement local possible pour les secteurs sensibles.</p>
             </div>
 
@@ -134,13 +136,13 @@
                     <div style="padding:1.25rem;border:1px solid rgba(0,229,176,0.2);border-radius:12px;">
                         <h3 style="margin:0 0 0.5rem;">💬 Chatbot IA sur mesure</h3>
                         <p style="margin:0;">Automatisez votre relation client 24h/24 : FAQ, qualification de leads, prise de rendez-vous et support niveau 1.</p>
-                        <p style="margin:0.75rem 0;font-weight:600;">À partir de 1 500 €, opérationnel en 2 à 3 semaines.</p>
+                        <p style="margin:0.75rem 0;font-weight:600;">Dès 990 €, puis 79 € par mois. Opérationnel en 2 à 3 semaines.</p>
                         <a href="/solutions-ia-entreprise/chatbot-ia-sur-mesure" style="color:var(--accent);text-decoration:none;font-weight:600;">Découvrir le chatbot IA →</a>
                     </div>
                     <div style="padding:1.25rem;border:1px solid rgba(0,229,176,0.2);border-radius:12px;">
                         <h3 style="margin:0 0 0.5rem;">📞 Assistant vocal intelligent</h3>
                         <p style="margin:0;">Votre standard téléphonique IA répond aux appels en moins de 3 secondes, prend les rendez-vous et transfère les urgences. Zéro appel manqué, même la nuit et le week-end.</p>
-                        <p style="margin:0.75rem 0;font-weight:600;">De 3 000 à 8 000 €, opérationnel en 4 à 8 semaines.</p>
+                        <p style="margin:0.75rem 0;font-weight:600;">490 €, puis 79 € par mois avec 150 minutes d'appel comprises. Opérationnel en 4 à 8 semaines.</p>
                         <figure class="content-figure" style="margin:1rem 0;">
                             <img src="/Agent_vocal_mutlitache.webp" width="900" height="498" loading="lazy" decoding="async"
                                  alt="Assistant vocal IA multitâche d'Oakflow AI : prise d'appel, qualification, prise de rendez-vous et transfert des urgences" />
@@ -151,7 +153,7 @@
                     <div style="padding:1.25rem;border:1px solid rgba(0,229,176,0.2);border-radius:12px;">
                         <h3 style="margin:0 0 0.5rem;">🤖 Agents IA orchestrateurs</h3>
                         <p style="margin:0;">Des workflows autonomes qui planifient, décident et agissent : qualification leads, envoi de devis, relances, mise à jour CRM, tout en autonomie. L'IA qui remplace des heures de travail répétitif.</p>
-                        <p style="margin:0.75rem 0;font-weight:600;">De 3 000 à 8 000 €, opérationnel en 4 à 8 semaines.</p>
+                        <p style="margin:0.75rem 0;font-weight:600;">Sur devis, opérationnel en 4 à 8 semaines.</p>
                         <figure class="content-figure" style="margin:1rem 0;">
                             <img src="/enrichissement_qualification_leads.webp" width="900" height="328" loading="lazy" decoding="async"
                                  alt="Agent IA orchestrateur d'Oakflow AI enrichissant et qualifiant automatiquement les leads B2B avant leur envoi dans le CRM" />
@@ -174,8 +176,8 @@
         <div class="container" style="max-width:900px;">
             <div class="glass-card fade-up">
                 <h2>Combien coûte une solution IA pour une PME ?</h2>
-                <p>Oakflow AI facture un forfait de mise en place, pas un abonnement par utilisateur. Le tarif dépend du nombre d'outils à connecter et du niveau d'autonomie attendu de l'IA.</p>
-                <table class="stack-table">
+                <p>Oakflow AI facture une mise en place, puis un abonnement mensuel sans supplément par utilisateur. Le tarif dépend du nombre d'outils à connecter et du niveau d'autonomie attendu de l'IA.</p>
+                <table class="stack-table prix-table">
                     <thead>
                         <tr>
                             <th>Prestation</th>
@@ -189,19 +191,19 @@
                             <td>Chatbot IA sur mesure</td>
                             <td>FAQ, qualification de leads, prise de rendez-vous, support niveau 1</td>
                             <td>2 à 3 semaines</td>
-                            <td>À partir de 1 500 €</td>
+                            <td>Dès 990 €, puis 79 €/mois</td>
                         </tr>
                         <tr>
                             <td>Assistant vocal intelligent</td>
-                            <td>Standard téléphonique, prise de rendez-vous, transfert des urgences</td>
+                            <td>Standard téléphonique, prise de rendez-vous, transfert des urgences. 150 minutes d'appel comprises par mois</td>
                             <td>4 à 8 semaines</td>
-                            <td>3 000 à 8 000 €</td>
+                            <td>490 €, puis 79 €/mois</td>
                         </tr>
                         <tr>
                             <td>Agent IA orchestrateur</td>
                             <td>Qualification des leads, envoi de devis, relances, mise à jour du CRM</td>
                             <td>4 à 8 semaines</td>
-                            <td>3 000 à 8 000 €</td>
+                            <td>Sur devis</td>
                         </tr>
                         <tr>
                             <td>Audit IA</td>
@@ -223,10 +225,9 @@
                 <ul style="margin:1rem 0;padding-left:1.5rem;">
                     <li><strong>Réduction des coûts opérationnels :</strong> automatisation des tâches répétitives (traitement emails, saisie CRM, relances).</li>
                     <li><strong>Gain de temps commercial :</strong> les leads sont qualifiés et relancés automatiquement. Votre équipe se concentre sur les deals à fort potentiel.</li>
-                    <li><strong>Scalabilité sans embauche :</strong> l'IA gère les pics d'activité sans surcoût. 10 appels ou 1 000 appels, le coût reste le même.</li>
+                    <li><strong>Scalabilité sans embauche :</strong> l'IA gère les pics d'activité sans recrutement, y compris plusieurs appels en même temps.</li>
                     <li><strong>Souveraineté des données :</strong> toutes les solutions Oakflow AI sont déployées sur infrastructure européenne. Vos données ne quittent pas l'Europe.</li>
                 </ul>
-                <p>Le cas le plus parlant est celui d'une PME industrielle de <strong>Nanterre</strong> : son assistant vocal qualifie 80 appels par jour, y compris hors horaires de bureau. Résultat, zéro appel perdu, sans recrutement au standard.</p>
                 <div style="margin-top:1.5rem;">
                     <a href="https://calendly.com/oakflowai/30min" class="btn-primary" target="_blank" rel="noopener noreferrer">
                         Estimer mon ROI IA →
@@ -246,7 +247,7 @@
                 </details>
                 <details style="margin-bottom:1rem;">
                     <summary style="cursor:pointer;font-weight:600;padding:0.75rem 0;">Combien coûte une solution IA pour PME ?</summary>
-                    <p style="padding:0.5rem 0 0.75rem;">Le budget varie selon la complexité : un chatbot de base démarre à partir de 1 500 €, un assistant vocal ou un agent orchestrateur sur mesure entre 3 000 et 8 000 €. L'audit initial est toujours gratuit et permet d'estimer le ROI avant tout engagement.</p>
+                    <p style="padding:0.5rem 0 0.75rem;">Le budget varie selon la complexité : un chatbot démarre à 990 €, puis 79 € par mois ; un assistant vocal coûte 490 € de mise en place, puis 79 € par mois avec 150 minutes d'appel comprises ; un agent orchestrateur sur mesure se chiffre sur devis. L'audit initial est toujours gratuit et permet d'estimer le ROI avant tout engagement.</p>
                 </details>
                 <details style="margin-bottom:1rem;">
                     <summary style="cursor:pointer;font-weight:600;padding:0.75rem 0;">Faut-il des données pour démarrer avec l'IA ?</summary>

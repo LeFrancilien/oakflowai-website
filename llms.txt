@@ -20,18 +20,18 @@
 - Assistant Vocal Intelligent : agent vocal IA, prise de RDV, qualification lead automatique
 - Agents IA multi-tâches : orchestrateur avec sous-agents Mail, Calendrier, CRM, Recherche
 
-## Tarifs (à partir de)
+## Tarifs
 
-- Workflow n8n simple (formulaire vers CRM, notification, synchronisation) : 490€, livré en 1 semaine
-- Workflow n8n avancé (IA + plusieurs intégrations) : 800 à 2 500€, livré en 2 à 3 semaines
-- Projet d'automatisation complet multi-outils : 2 500 à 5 000€, livré en 3 à 6 semaines
-- Maintenance mensuelle n8n : 149€/mois, sans engagement
-- Hébergement self-hosted sur VPS français : 10 à 20€/mois
-- Chatbot IA sur mesure : à partir de 1 500€, opérationnel en 2 à 3 semaines
-- Assistant Vocal Intelligent : 3 000 à 8 000€, opérationnel en 4 à 8 semaines
-- Agent IA orchestrateur : 3 000 à 8 000€, opérationnel en 4 à 8 semaines
-- Audit & Architecture : 350€
-- Audit initial ROI : GRATUIT (30 min)
+- Audit : gratuit (30 min)
+- Automatisation simple, une tâche (mails, relances ou factures) : 490 €
+- Automatisation avancée, plusieurs outils reliés : à partir de 990 €
+- Chatbot IA formé sur les documents du client : à partir de 990 €, puis 79 € par mois
+- Assistant vocal : 490 €, puis 79 € par mois avec 150 minutes d'appel comprises
+- Agent IA sur mesure et projet complet multi-outils : sur devis
+- Suivi d'une automatisation : 1 mois compris, puis 79 € par mois en option
+- Hébergement self-hosted de n8n sur VPS français : 10 à 20 € par mois
+- Vidéo immobilière à partir de photos : 79 € par annonce
+- Studio Oakflow, vidéos pour commerces indépendants : vidéo de 15 s 49 €, vidéo de 30 s 79 €, story 29 €, spot de 30 s 290 €
 
 ## À propos de l'auteur
 
