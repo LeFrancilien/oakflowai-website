@@ -55,6 +55,7 @@ section>h2,.titre h2{font-size:clamp(30px,4vw,50px);max-width:14em}
 .demos{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(28px,4vw,64px);align-items:center}
 .demos .titre{display:block}.demos .titre h2{font-size:clamp(30px,3.4vw,44px)}.demos .titre p{margin-top:20px}
 .mur{--l:min(calc((100svh - 270px)*9/16),19vw,270px);display:grid;grid-template-columns:repeat(3,var(--l));gap:clamp(18px,2vw,32px)}
+.vedette{--l:min(calc((100svh - 200px)*9/16),420px);padding-top:92px;display:grid;grid-template-columns:minmax(0,1fr) var(--l);gap:clamp(28px,6vw,110px);align-items:center}.vedette .titre{display:block}.vedette .titre p{margin-top:20px}
 .film{position:relative;margin:0}
 .film canvas{position:absolute;inset:-20px -20px auto;width:calc(100% + 40px);height:calc(var(--l)*16/9 + 40px);filter:blur(34px) saturate(1.2);opacity:.38;z-index:-1}
 .film button{position:relative;display:block;width:100%;padding:0;border:1px solid rgba(255,255,255,.16);border-radius:6px;overflow:hidden;background:#000;cursor:pointer}
@@ -100,6 +101,7 @@ footer{border-top:1px solid var(--trait);padding:28px var(--marge) 40px;display:
  .plis{position:relative;height:86vw;margin-top:20px}.calque{width:88%;left:4%;top:6%}.nom{display:none}
  .fiche{margin-top:20px}
  .titre,.preuves,.questions{grid-template-columns:minmax(0,1fr);gap:24px}
+ .vedette{--l:min(100%,360px);grid-template-columns:minmax(0,1fr)}.vedette .film{width:var(--l);margin:0 auto}
  .mur{--l:min(74vw,300px);margin:0 calc(-1*var(--marge));padding:24px var(--marge);overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:var(--marge);scrollbar-width:none}.film{scroll-snap-align:start}
  .bande{grid-template-columns:minmax(0,1fr);gap:32px;margin-top:44px}.temps>div{height:52vw}
  .pack,.bas{grid-template-columns:minmax(0,1fr)}.ligne{column-gap:18px}.ligne p{grid-column:1/-1}.cadres{gap:6px;justify-self:start}.cadres span{padding:6px;font-size:13px}
@@ -144,6 +146,11 @@ footer{border-top:1px solid var(--trait);padding:28px var(--marge) 40px;display:
       </aside>
     </div>
   </div>
+
+  <section id="film" class="vedette">
+    <div class="titre"><h2>Quatre commerces, un seul plan.</h2><p>Le rideau se lève, le bouquet se ferme, le pain dore, la chaussure brille. Trente secondes sans coupure, avec le son.</p><p>Touchez la vidéo pour l'écouter. Chez vous, on montre votre vitrine et vos produits, à partir de vos photos.</p></div>
+    <figure class="film"><canvas width="18" height="32" aria-hidden="true"></canvas><button type="button"><video src="/studio-oakflow/media/presentation.mp4" poster="/studio-oakflow/media/presentation.webp" muted loop playsinline preload="none" data-son></video><span>Lire</span></button><figcaption><h3>D'une vitrine à l'autre</h3>Commerces imaginaires, images générées par IA.</figcaption></figure>
+  </section>
 
   <section id="demos" class="demos">
     <div class="titre"><h2>Regardez avant de m'appeler.</h2><p>Trois films de démonstration. Touchez une vidéo pour la lancer, avec le son quand il y en a un.</p></div>
