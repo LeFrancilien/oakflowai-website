@@ -239,15 +239,17 @@ function deplier() {
   const r = ouverture.getBoundingClientRect(), tel = etroit.matches;
   const avance = calme.matches ? (tel ? 1 : 0) : tel ? borne((innerHeight * .75 - plis.getBoundingClientRect().top) / (innerHeight * .6)) : borne(-r.top / (r.height - innerHeight));
   const k = doux(avance / .72), l = calques[0].offsetWidth, h = calques[0].offsetHeight, haut = plis.parentElement.offsetHeight;
+  // Image fermée : réduite pour s'arrêter au-dessus du titre
+  const s = tel ? 1 : Math.min(1, (accroche.offsetTop - calques[0].offsetTop - 36) / h), dx = -l * (1 - s) / 2, dy = -h * (1 - s) / 2;
   calques.forEach((c, i) => {
     const n = 4 - i, pas = tel ? h * .2 : Math.min(h * .27, haut * .145);
-    c.style.transform = `translate3d(${mix(n * 7, tel ? 0 : -l * .03, k)}px,${mix(-n * 5, n * pas - (tel ? h * .04 : h * .2), k)}px,${-n * 2}px) rotateX(${mix(2, 60, k)}deg) rotateY(${mix(9, 0, k)}deg) rotateZ(${mix(0, -15, k)}deg) scale(${mix(1, .8, k)})`;
+    c.style.transform = `translate3d(${mix(dx + n * 7, tel ? 0 : -l * .03, k)}px,${mix(dy - n * 5, n * pas - (tel ? h * .04 : h * .2), k)}px,${-n * 2}px) rotateX(${mix(2, 60, k)}deg) rotateY(${mix(9, 0, k)}deg) rotateZ(${mix(0, -15, k)}deg) scale(${mix(s, .8, k)})`;
   });
   if (!tel) { const o = plis.getBoundingClientRect(); noms.forEach((e, i) => { const b = calques[i].getBoundingClientRect(); e.style.transform = `translate(${Math.min(b.right - o.left + 14, plis.parentElement.offsetWidth - 180)}px,${b.top - o.top + b.height * .3}px)`; e.style.opacity = doux((avance - .5 - (4 - i) * .04) / .14); }); }
   accroche.style.opacity = tel || calme.matches ? 1 : 1 - doux(avance / .26); accroche.style.visibility = accroche.style.opacity == 0 ? 'hidden' : 'visible';
 }
 let prevu; const demande = () => { cancelAnimationFrame(prevu); prevu = requestAnimationFrame(deplier); };
-addEventListener('scroll', demande, { passive: true }); addEventListener('resize', demande); calme.addEventListener('change', demande); deplier();
+addEventListener('scroll', demande, { passive: true }); addEventListener('resize', demande); calme.addEventListener('change', demande); document.fonts.ready.then(deplier); deplier();
 
 const films = [...document.querySelectorAll('.film')].map(f => { const v = f.querySelector('video'), c = f.querySelector('canvas'), x = c.getContext('2d'), b = f.querySelector('button'), t = b.querySelector('span');
   const halo = s => { try { x.drawImage(s, 0, 0, c.width, c.height); } catch {} };
