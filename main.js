@@ -378,6 +378,15 @@ bars.forEach(b => {
 
     retour.addEventListener('click', () => { effacerErreurs(); aller(n - 1); });
 
+    // Lien venu de la page Studio Oakflow : le service est déjà choisi.
+    let depart = 0;
+    if (new URLSearchParams(location.search).get('service') === 'studio') {
+        form.querySelector('[value="Studio Oakflow"]').checked = true;
+        form.service.forEach(r => { if (r.checked) r.dispatchEvent(new Event('change', { bubbles: true })); });
+        remplirLettre();
+        depart = 1;
+    }
+
     function chargerCalendrier() {
         $('calendly-gate').hidden = false;
         const s = document.createElement('script');
@@ -437,7 +446,7 @@ bars.forEach(b => {
     });
 
     remplirLettre();
-    aller(0, false);
+    aller(depart, false);
 })();
 
 // ── Haut de page : trois documents se remplissent, le visiteur valide ──

@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studio Oakflow, vidéos pour les commerces de Clichy</title>
+<meta name="description" content="Vidéos courtes, stories et spot de 30 secondes pour les commerces indépendants de Clichy. À la carte, sans abonnement, dès 29 €.">
+<link rel="canonical" href="https://www.oakflowai.com/studio-oakflow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Studio Oakflow, vidéos pour les commerces de Clichy">
+<meta property="og:description" content="Vidéos courtes, stories et spot de 30 secondes pour les commerces indépendants. À la carte, sans abonnement, dès 29 €.">
+<meta property="og:url" content="https://www.oakflowai.com/studio-oakflow">
+<meta property="og:image" content="https://www.oakflowai.com/studio-oakflow/media/partage.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#020617">
+<link rel="icon" href="/studio-oakflow/media/logo.svg">
+<link rel="preload" href="/studio-oakflow/polices/titres.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Titres;src:url(/studio-oakflow/polices/titres.woff2) format("woff2");font-weight:100 1000;font-display:swap}
+@font-face{font-family:Texte;src:url(/studio-oakflow/polices/texte.woff2) format("woff2");font-weight:100 1000;font-display:swap}
+:root{--fond:#020617;--carte:#0a1024;--trait:#1f2942;--blanc:#f6f4ee;--gris:#a5aec2;--lampe:#ffc477;--vert:#00e5b0;--marge:clamp(20px,4.2vw,64px)}
+*{box-sizing:border-box}main{overflow-x:clip}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{margin:0;background:var(--fond);color:var(--blanc);font:400 18px/1.5 Texte,system-ui,sans-serif}
+h1,h2,h3{font-family:Titres,system-ui,sans-serif;font-weight:800;line-height:.95;word-spacing:.06em;margin:0;text-wrap:balance}
+p{margin:0}a{color:inherit;text-underline-offset:.2em}
+:focus-visible{outline:2px solid var(--lampe);outline-offset:4px}
+.bouton{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:3px;background:var(--vert);color:#02120e;font-weight:700;text-decoration:none;white-space:nowrap}
+.bouton:hover{background:#5cf3cf}.bouton:active{transform:translateY(1px)}
+.tete{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;gap:32px;height:72px;padding:0 var(--marge);background:linear-gradient(var(--fond) 55%,transparent)}
+.marque{display:flex;align-items:center;gap:12px;margin-right:auto;font:800 28px/1 Titres;text-decoration:none}.marque img{height:36px;width:auto}
+.tete nav{display:flex;gap:28px}.tete nav a{color:var(--gris);text-decoration:none;font-size:16px;padding:10px 0}.tete nav a:hover{color:var(--blanc)}
+.tete .bouton{min-height:44px;padding:0 18px;font-size:16px}
+
+/* ouverture */
+.ouverture{height:280vh}
+.scene{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) minmax(340px,400px);gap:48px;align-items:center;padding:72px var(--marge) 0;background:radial-gradient(60% 55% at 32% 40%,rgba(255,190,110,.17),transparent 70%)}
+.pile{position:relative;height:100%;perspective:1700px}
+.calque{position:absolute;left:0;top:5%;width:min(100%,86vh);aspect-ratio:16/10;border-radius:6px;overflow:hidden;border:1px solid rgba(255,220,170,.32);background:#060a18;transform-origin:50% 50%;will-change:transform}
+.calque img{display:block;width:100%;height:100%;object-fit:cover}
+.nom{position:absolute;left:0;top:0;opacity:0;font-size:16px;line-height:1.3;color:var(--gris);width:190px;pointer-events:none}.nom b{display:block;color:var(--blanc);font:800 27px/1 Titres}
+.accroche{position:absolute;left:0;bottom:clamp(28px,6vh,64px);max-width:760px}
+h1{font-size:clamp(56px,7.3vw,124px)}
+.accroche p{margin-top:16px;max-width:33em;font-size:20px}
+.fiche{position:relative;z-index:3;background:var(--carte);border:1px solid var(--trait);border-radius:6px;padding:28px}
+.fiche h2{font-size:42px}.fiche ul{list-style:none;padding:0;margin:20px 0 24px;border-top:1px solid var(--trait)}.fiche li{padding:11px 0;border-bottom:1px solid var(--trait)}
+.fiche p{color:var(--gris);margin-top:12px}.fiche .bouton{width:100%}.fiche small{display:block;margin-top:14px;font-size:15px;color:var(--gris)}
+
+section{padding:clamp(72px,10vw,150px) var(--marge) 0}
+section>h2,.titre h2{font-size:clamp(46px,5.6vw,92px);max-width:14em}
+.titre{display:grid;grid-template-columns:1.6fr 1fr;gap:40px;align-items:end}.titre p{color:var(--gris);max-width:30em}
+
+/* démos */
+.mur{display:grid;grid-template-columns:repeat(12,1fr);gap:72px 32px;margin-top:72px}
+.film{position:relative;margin:0}.film:nth-child(1){grid-column:1/5}.film:nth-child(2){grid-column:5/9}.film:nth-child(3){grid-column:9/13;align-self:end}
+.film canvas{position:absolute;inset:-34px -34px 60px;width:calc(100% + 68px);height:calc(100% - 60px);filter:blur(46px) saturate(1.3);opacity:.5;z-index:-1}
+.film button{position:relative;display:block;width:100%;padding:0;border:1px solid rgba(255,255,255,.16);border-radius:6px;overflow:hidden;background:#000;cursor:pointer}
+.film video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover}.film:nth-child(3) video{aspect-ratio:16/10}
+.film button span{position:absolute;right:12px;bottom:12px;background:rgba(2,6,23,.86);color:var(--blanc);border-radius:3px;padding:9px 13px;font:600 15px/1 Texte}
+.film figcaption{margin-top:18px;color:var(--gris);font-size:16px}.film h3{font-size:32px;color:var(--blanc);margin-bottom:6px}
+
+/* trente secondes */
+.bande{display:grid;grid-template-columns:8fr 6fr 11fr 7fr;gap:6px;margin-top:64px}
+.temps>div{height:clamp(170px,21vw,320px);border-radius:3px;background:var(--carte) center/cover;display:flex;align-items:end;padding:16px;font:800 clamp(24px,2.5vw,42px)/.95 Titres}
+.temps b{display:block;margin-top:16px;color:var(--lampe);font:800 26px/1 Titres;word-spacing:.14em}.temps p{margin-top:8px;color:var(--gris);font-size:17px;padding-right:16px}
+.articles{background:linear-gradient(135deg,#5b2a18,#c77835 60%,#f0c07a)!important}.promo{background:var(--lampe)!important;color:#1a0f02}
+
+/* offres */
+.carte{margin-top:64px}.carte .prix{font:800 1em/1 Titres;word-spacing:.06em;white-space:nowrap;color:var(--lampe);font-variant-numeric:tabular-nums}.carte ul{margin:0;padding:0;list-style:none}.gris{color:var(--gris)}
+.ligne{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 32px;align-items:baseline;padding:26px 0;border-top:1px solid var(--trait)}
+.ligne h3{font-size:clamp(30px,3.6vw,48px)}.ligne .prix{font-size:clamp(34px,4vw,54px)}.ligne p{grid-column:1;max-width:36em;color:var(--gris)}
+.pack{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);align-items:center;margin-top:24px;padding:clamp(26px,4.4vw,56px);background:var(--lampe);color:#1a0f02;border-radius:6px}
+.pack h3{font-size:clamp(42px,5.4vw,76px)}.pack p{margin-top:14px;max-width:28em}
+.cadres{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:560px;width:100%;justify-self:end}.cadres span{aspect-ratio:9/13;border:2px solid #1a0f02;border-radius:4px;padding:8px;font:600 14px/1.2 Texte;display:flex;align-items:end}.cadres .r{background:#1a0f02;color:var(--lampe)}
+.montant{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;margin-top:24px}.montant .prix{color:inherit;font-size:clamp(66px,8vw,112px)}.montant span{font-weight:600;line-height:1.3}
+.bas{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:48px clamp(28px,4vw,56px);padding-top:clamp(48px,6vw,80px)}.bas h3{font-size:32px;margin-bottom:16px}.bas dl{margin:0}
+.bas li,.bas dl div{padding:12px 0;border-top:1px solid var(--trait)}.bas dl div{display:flex;justify-content:space-between;gap:20px}.bas dd{margin:0;font-weight:700;white-space:nowrap;color:var(--lampe)}
+.avalider{display:inline-block;border:1px dashed currentColor;border-radius:3px;padding:3px 9px;font:600 15px/1.3 Texte}
+
+.preuves{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:end}
+.preuves h2{font-size:clamp(46px,5.6vw,92px)}.preuves dl{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:32px}.preuves dt{font:800 clamp(54px,6.2vw,100px)/.9 Titres;color:var(--lampe)}.preuves dd{margin:10px 0 0;color:var(--gris)}
+
+.questions{display:grid;grid-template-columns:1fr 1.6fr;gap:56px}.questions h2{font-size:clamp(46px,5.6vw,92px)}
+details{border-top:1px solid var(--trait)}details:last-child{border-bottom:1px solid var(--trait)}
+summary{cursor:pointer;padding:20px 0;font-size:21px;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:20px}summary::-webkit-details-marker{display:none}summary::after{content:"+";color:var(--lampe);font-weight:400}details[open] summary::after{content:"\2212"}
+details p{padding:0 40px 22px 0;color:var(--gris)}
+.fin{padding-bottom:clamp(72px,10vw,150px)}.fin h2{font-size:clamp(56px,8.6vw,146px)}.fin p{margin:24px 0 32px;color:var(--gris);max-width:32em;font-size:20px}
+footer{border-top:1px solid var(--trait);padding:28px var(--marge) 40px;display:flex;flex-wrap:wrap;gap:10px 32px;color:var(--gris);font-size:16px}footer span:last-child{flex-basis:100%}
+
+@media (max-width:900px){
+ .tete nav{display:none}.tete{gap:12px}.marque{font-size:23px;gap:8px;white-space:nowrap}.marque img{height:30px}.tete .bouton{padding:0 13px;font-size:15px}
+ .ouverture{height:auto}
+ .scene{position:static;height:auto;display:block;padding-top:96px}
+ .pile{height:auto;display:flex;flex-direction:column;perspective:1000px}
+ .accroche{position:static;order:-1}h1{font-size:clamp(56px,17.5vw,92px)}
+ .plis{position:relative;height:86vw;margin-top:20px}.calque{width:88%;left:4%;top:6%}.nom{display:none}
+ .fiche{margin-top:20px}
+ .titre,.preuves,.questions{grid-template-columns:minmax(0,1fr);gap:24px}
+ .mur{gap:56px 0;margin-top:44px}.film:nth-child(n){grid-column:1/-1}.film:nth-child(-n+2) button{width:82%}.film:nth-child(2) button{margin-left:auto}
+ .bande{grid-template-columns:minmax(0,1fr);gap:32px;margin-top:44px}.temps>div{height:52vw}
+ .pack,.bas{grid-template-columns:minmax(0,1fr)}.ligne{column-gap:18px}.ligne p{grid-column:1/-1}.cadres{gap:6px;justify-self:start}.cadres span{padding:6px;font-size:13px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ouverture{height:auto}.scene{position:relative}}
+</style>
+</head>
+<body>
+<header class="tete">
+  <a class="marque" href="/studio-oakflow"><img src="/studio-oakflow/media/logo.svg" alt="">Studio Oakflow</a>
+  <nav aria-label="Sections"><a href="#demos">Démos</a><a href="#spot">Le spot</a><a href="#offres">Offres</a><a href="#questions">Questions</a><a href="/">Oakflow AI</a></nav>
+  <a class="bouton" href="/?service=studio#cta">Demander une vidéo</a>
+</header>
+
+<main id="haut">
+  <div class="ouverture">
+    <div class="scene">
+      <div class="pile">
+        <div class="plis" aria-hidden="true">
+          <div class="calque"><img src="/studio-oakflow/media/calque-son.webp" alt=""></div>
+          <div class="calque"><img src="/studio-oakflow/media/calque-ciel.webp" alt=""></div>
+          <div class="calque"><img src="/studio-oakflow/media/calque-volumes.webp" alt=""></div>
+          <div class="calque"><img src="/studio-oakflow/media/calque-lumiere.webp" alt=""></div>
+          <div class="calque"><img src="/studio-oakflow/media/calque-image.webp" alt=""></div>
+          <div class="nom"><b>Le son</b>calé sur chaque image</div>
+          <div class="nom"><b>La vue du ciel</b>photo aérienne IGN</div>
+          <div class="nom"><b>Votre quartier</b>immeubles à la bonne hauteur</div>
+          <div class="nom"><b>La lumière</b>à l'heure que vous voulez</div>
+          <div class="nom"><b>L'image</b>ce que voient vos clients</div>
+        </div>
+        <div class="accroche">
+          <h1>De l'espace à votre vitrine.</h1>
+          <p>Un spot de 30 secondes pour votre commerce : votre rue, votre façade, vos articles, votre promotion. Je commence par Clichy.</p>
+        </div>
+      </div>
+      <aside class="fiche">
+        <h2>30 minutes, gratuit</h2>
+        <p>On regarde ensemble ce qu'un client trouve quand il cherche votre commerce.</p>
+        <ul><li>Votre fiche et vos horaires</li><li>Vos réseaux sociaux</li><li>Votre site, sur téléphone</li></ul>
+        <a class="bouton" href="https://calendly.com/oakflowai/30min">Réserver mon audit gratuit</a>
+        <small>Vous repartez avec trois choses à corriger, même si on ne travaille pas ensemble.</small>
+      </aside>
+    </div>
+  </div>
+
+  <section id="demos">
+    <div class="titre"><h2>Regardez avant de m'appeler.</h2><p>Trois films de démonstration. Touchez une vidéo pour la lancer, avec le son quand il y en a un.</p></div>
+    <div class="mur">
+      <figure class="film"><canvas width="18" height="32" aria-hidden="true"></canvas><button type="button"><video src="/studio-oakflow/media/descente.mp4" poster="/studio-oakflow/media/descente.webp" muted loop playsinline preload="none" data-son></video><span>Lire</span></button><figcaption><h3>La descente</h3>De l'espace au trottoir en 8 secondes, avec le son. Façade et vitrine inventées : la vôtre prend leur place.</figcaption></figure>
+      <figure class="film"><canvas width="18" height="32" aria-hidden="true"></canvas><button type="button"><video src="/studio-oakflow/media/restaurant.mp4" poster="/studio-oakflow/media/restaurant.webp" muted loop playsinline preload="none" data-son></video><span>Lire</span></button><figcaption><h3>Midi moins dix</h3>16 secondes pour un plat du jour et une réservation. Restaurant inventé.</figcaption></figure>
+      <figure class="film"><canvas width="32" height="20" aria-hidden="true"></canvas><button type="button"><video src="/studio-oakflow/media/rue.mp4" poster="/studio-oakflow/media/rue.webp" muted loop playsinline preload="none"></video><span>Lire</span></button><figcaption><h3>La rue s'allume</h3>Une ambiance de fin de journée. Rue imaginaire, images générées par IA.</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="spot">
+    <h2>Trente secondes, quatre temps.</h2>
+    <div class="bande">
+      <div class="temps"><div style="background-image:url(/studio-oakflow/media/temps-1.webp)"></div><b>0 à 8 s</b><p>La caméra part de l'espace et descend jusqu'à votre rue.</p></div>
+      <div class="temps"><div style="background-image:url(/studio-oakflow/media/temps-2.webp)"></div><b>8 à 12 s</b><p>Votre vraie façade, vitrine allumée.</p></div>
+      <div class="temps"><div class="articles">Vos articles</div><b>12 à 23 s</b><p>Quatre ou cinq produits en gros plan, avec leur prix si vous le souhaitez.</p></div>
+      <div class="temps"><div class="promo">Votre offre du mois</div><b>23 à 30 s</b><p>La promotion, l'adresse, les horaires.</p></div>
+    </div>
+  </section>
+
+  <section id="offres">
+    <div class="titre"><h2>Commencez petit.</h2><p>Vous prenez ce dont vous avez besoin, à la carte et sans abonnement. Chaque vidéo est prête pour Instagram, TikTok et Facebook.</p></div>
+    <div class="carte">
+  <article class="ligne"><h3>Vidéo courte, 15 secondes</h3><div class="prix">49 €</div><p>Format vertical, avec vos photos, des textes à l'écran et de la musique.</p></article>
+  <article class="ligne"><h3>Vidéo courte, 30 secondes</h3><div class="prix">79 €</div><p>Pareil, avec la place de montrer plus de produits ou une promotion.</p></article>
+  <article class="ligne"><h3>Story, 30 secondes</h3><div class="prix">29 €</div><p>Pour une annonce : un arrivage, un changement d'horaires, une offre.</p></article>
+  <article class="ligne"><h3>De l'espace à la boutique</h3><div class="prix">290 €</div><p>Un spot de 30 secondes, avec le son. La caméra descend de l'espace jusqu'à votre vitrine, puis montre vos produits, votre adresse et vos horaires.</p></article>
+
+  <article class="pack">
+    <div>
+      <h3>Le pack réseaux sociaux</h3>
+      <p>Quatre vidéos courtes de 15 ou 30 secondes, au choix, et quatre stories de 30 secondes.</p>
+      <div class="montant"><div class="prix">150 €</div><span>Tarif de lancement,<br>3 premiers clients.<br>Ensuite 290 €.</span></div>
+    </div>
+    <div class="cadres" aria-hidden="true"><span class="r">Vidéo</span><span class="r">Vidéo</span><span class="r">Vidéo</span><span class="r">Vidéo</span><span>Story</span><span>Story</span><span>Story</span><span>Story</span></div>
+  </article>
+
+  <div class="bas">
+    <div><h3>En option</h3><dl>
+      <div><dt>Story de 31 à 60 secondes</dt><dd>+ 15 €</dd></div>
+      <div><dt>Corrections supplémentaires, par vidéo</dt><dd>15 €</dd></div>
+      <div><dt>Textes en anglais, par vidéo</dt><dd>15 €</dd></div>
+      <div><dt>Livraison en 48 heures</dt><dd>+ 30 %</dd></div>
+    </dl></div>
+    <div><h3>Toujours compris</h3><ul>
+      <li>Une vidéo prête pour Instagram, TikTok et Facebook</li>
+      <li>La liste des photos à prendre avec votre téléphone</li>
+      <li>Le texte à publier avec chaque vidéo</li>
+      <li>Une série de corrections par vidéo</li>
+      <li>L'usage sur vos réseaux, votre site et en boutique</li>
+    </ul></div>
+    <div><h3>Non compris</h3><ul class="gris">
+      <li>Les prises de vue sur place</li>
+      <li>La publication sur vos comptes et les réponses aux messages</li>
+      <li>Le budget publicitaire</li>
+    </ul></div>
+  </div>
+    </div>
+  </section>
+
+  <section class="preuves">
+    <h2>Je le fais d'abord pour mes propres chaînes.</h2>
+    <dl><div><dt>82 000</dt><dd>abonnés cumulés sur TikTok, Facebook et Instagram</dd></div><div><dt>697 000</dt><dd>vues sur un seul épisode</dd></div><dd style="grid-column:1/-1;margin:0"><a href="https://www.tiktok.com/@pepinsdefamille">Pépins de Famille</a>, une série animée que j'écris et produis seul, avec l'IA. Chiffres relevés le 22 décembre 2026.</dd></dl>
+  </section>
+
+  <section class="questions" id="questions">
+    <h2>Vos questions</h2>
+    <div>
+      <details open><summary>Combien de clients vais-je gagner ?</summary><p>Je ne promets pas de chiffre. Je m'engage sur le nombre de vidéos et sur les délais. À vous de dire en caisse si les gens parlent de la vidéo, et on ajuste.</p></details>
+      <details><summary>Dois-je me filmer ?</summary><p>Non. Il me faut des photos de la vitrine et de quelques articles, prises avec votre téléphone. Je vous envoie la liste.</p></details>
+      <details><summary>Les vidéos sont-elles faites par IA ?</summary><p>En partie. Votre façade et vos articles sont de vraies photos. Le reste est animé avec l'IA, et c'est signalé quand une image est générée.</p></details>
+      <details><summary>Est-ce que je m'engage sur la durée ?</summary><p>Non. Il n'y a pas d'abonnement : vous commandez une vidéo ou un pack, et vous revenez quand vous voulez.</p></details>
+    </div>
+  </section>
+
+  <section class="fin">
+    <h2>On regarde votre vitrine ?</h2>
+    <p>Dites-moi ce que vous vendez et ce que vous voulez annoncer. Vous pouvez aussi m'écrire à <a href="mailto:oakflowai@gmail.com">oakflowai@gmail.com</a>.</p>
+    <a class="bouton" href="/?service=studio#cta">Demander une vidéo</a>
+  </section>
+</main>
+<footer><span>Studio Oakflow, Cyril De la Rue, Clichy</span><a href="/">Oakflow AI</a><a href="/mentions-legales">Mentions légales et confidentialité</a><span>Images : NASA GIBS (VIIRS), IGN BD ORTHO et BD TOPO, Licence Ouverte 2.0.</span></footer>
+
+<script>
+const calme = matchMedia('(prefers-reduced-motion: reduce)'), etroit = matchMedia('(max-width:900px)');
+const ouverture = document.querySelector('.ouverture'), calques = [...document.querySelectorAll('.calque')], noms = [...document.querySelectorAll('.nom')], accroche = document.querySelector('.accroche'), plis = document.querySelector('.plis');
+const borne = x => Math.min(1, Math.max(0, x)), mix = (a, b, k) => a + (b - a) * k, doux = x => { x = borne(x); return x * x * (3 - 2 * x); };
+function deplier() {
+  const r = ouverture.getBoundingClientRect(), tel = etroit.matches;
+  const avance = calme.matches ? (tel ? 1 : 0) : tel ? borne((innerHeight * .75 - plis.getBoundingClientRect().top) / (innerHeight * .6)) : borne(-r.top / (r.height - innerHeight));
+  const k = doux(avance / .72), l = calques[0].offsetWidth, h = calques[0].offsetHeight, haut = plis.parentElement.offsetHeight;
+  calques.forEach((c, i) => {
+    const n = 4 - i, pas = tel ? h * .2 : Math.min(h * .27, haut * .145);
+    c.style.transform = `translate3d(${mix(n * 7, tel ? 0 : -l * .03, k)}px,${mix(-n * 5, n * pas - (tel ? h * .04 : h * .2), k)}px,${-n * 2}px) rotateX(${mix(2, 60, k)}deg) rotateY(${mix(9, 0, k)}deg) rotateZ(${mix(0, -15, k)}deg) scale(${mix(1, .8, k)})`;
+  });
+  if (!tel) { const o = plis.getBoundingClientRect(); noms.forEach((e, i) => { const b = calques[i].getBoundingClientRect(); e.style.transform = `translate(${Math.min(b.right - o.left + 14, plis.parentElement.offsetWidth - 180)}px,${b.top - o.top + b.height * .3}px)`; e.style.opacity = doux((avance - .5 - (4 - i) * .04) / .14); }); }
+  accroche.style.opacity = tel || calme.matches ? 1 : 1 - doux(avance / .26); accroche.style.visibility = accroche.style.opacity == 0 ? 'hidden' : 'visible';
+}
+let prevu; const demande = () => { cancelAnimationFrame(prevu); prevu = requestAnimationFrame(deplier); };
+addEventListener('scroll', demande, { passive: true }); addEventListener('resize', demande); calme.addEventListener('change', demande); deplier();
+
+const films = [...document.querySelectorAll('.film')].map(f => { const v = f.querySelector('video'), c = f.querySelector('canvas'), x = c.getContext('2d'), b = f.querySelector('button'), t = b.querySelector('span');
+  const halo = s => { try { x.drawImage(s, 0, 0, c.width, c.height); } catch {} };
+  const affiche = new Image(); affiche.onload = () => halo(affiche); affiche.src = v.poster;
+  const dire = () => { t.textContent = v.paused ? 'Lire' : v.dataset.son !== undefined && v.muted ? 'Activer le son' : 'Pause'; b.setAttribute('aria-label', t.textContent + ' : ' + f.querySelector('h3').textContent); };
+  ['play', 'pause', 'volumechange'].forEach(e => v.addEventListener(e, dire)); dire();
+  b.onclick = () => { if (v.dataset.son !== undefined && v.muted) { v.muted = false; v.currentTime = 0; v.play(); } else if (v.paused) v.play(); else { v.pause(); v.dataset.stop = 1; return; } delete v.dataset.stop; };
+  new IntersectionObserver(([e]) => { if (e.isIntersecting && !calme.matches && !v.dataset.stop) v.play().catch(() => {}); else if (!e.isIntersecting) v.pause(); }, { threshold: .35 }).observe(v);
+  return { v, halo }; });
+setInterval(() => films.forEach(({ v, halo }) => { if (!v.paused) halo(v); }), 120);
+</script>
+</body>
+</html>
