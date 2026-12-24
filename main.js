@@ -449,74 +449,44 @@ bars.forEach(b => {
     aller(depart, false);
 })();
 
-// ── Haut de page : trois documents se remplissent, le visiteur valide ──
-(function () {
-    const bureau = document.getElementById('bureau');
-    if (!bureau || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+// ── Film du haut de page : lecture à l'écran, son à la demande ──
+(() => {
+    const film = document.getElementById('film');
+    if (!film) return;
+    const video = film.querySelector('video');
+    const lecture = document.getElementById('filmLecture');
+    const son = document.getElementById('filmSon');
+    let voulu = !matchMedia('(prefers-reduced-motion: reduce)').matches;   // le visiteur garde la main
+    let visible = false;
 
-    const docs = [...bureau.querySelectorAll('.bu-doc')];
-    const etat = document.getElementById('bu-etat');
-    const bouton = document.getElementById('bu-valider');
-    const pause = ms => new Promise(ok => setTimeout(ok, ms));
-    let seul = true;      // la démo valide seule tant que le visiteur ne s'en mêle pas
-    let valider = null;   // renseigné quand un document attend sa validation
+    const majLecture = () => {
+        film.classList.toggle('is-arret', video.paused);
+        lecture.setAttribute('aria-label', video.paused ? 'Lire le film' : 'Mettre en pause');
+    };
+    const suivre = () => {
+        if (voulu && visible) video.play().catch(() => {});
+        else video.pause();
+    };
+    video.addEventListener('play', majLecture);
+    video.addEventListener('pause', majLecture);
+    majLecture();
 
-    const reprendreLaMain = () => { seul = false; };
-    bouton.addEventListener('pointerenter', reprendreLaMain);
-    bouton.addEventListener('focus', reprendreLaMain);
-    bouton.addEventListener('click', () => {
-        reprendreLaMain();
-        if (valider) valider();
-        else jouer();
+    lecture.addEventListener('click', () => { voulu = video.paused; visible = true; suivre(); });
+    son.addEventListener('click', () => {
+        video.muted = !video.muted;
+        son.textContent = video.muted ? 'Activer le son' : 'Couper le son';
+        son.setAttribute('aria-pressed', String(!video.muted));
+        if (!video.muted) {
+            video.currentTime = 0;
+            voulu = visible = true;
+            suivre();
+        }
     });
 
-    async function jouer() {
-        bouton.disabled = true;
-        docs.forEach(d => d.classList.remove('is-devant', 'is-suivant', 'is-rempli', 'is-tamponne', 'is-valide'));
-        bureau.classList.add('is-jouee');
-
-        for (const [i, doc] of docs.entries()) {
-            doc.classList.remove('is-suivant');
-            doc.classList.add('is-devant');
-            docs[i + 1]?.classList.add('is-suivant');
-            etat.textContent = "L'IA prépare";
-            bouton.textContent = doc.dataset.bouton;
-            bouton.hidden = false;
-            await pause(550);
-            doc.classList.add('is-rempli');
-            await pause(1250);
-
-            etat.textContent = 'À vous de valider';
-            bouton.disabled = false;
-            await new Promise(ok => {
-                valider = ok;
-                setTimeout(async () => {
-                    if (!seul || valider !== ok) return;
-                    bouton.classList.add('is-presse');
-                    await pause(180);
-                    bouton.classList.remove('is-presse');
-                    ok();
-                }, 1300);
-            });
-            valider = null;
-            bouton.disabled = true;
-            doc.classList.add('is-tamponne');
-            await pause(750);
-            doc.classList.replace('is-devant', 'is-valide');
-        }
-
-        bureau.classList.remove('is-jouee');
-        etat.textContent = 'Cinq tâches prêtes (exemples fictifs)';
-        bouton.textContent = 'Revoir';
-        bouton.disabled = false;
-    }
-
-    const obs = new IntersectionObserver(entrees => {
-        if (!entrees.some(e => e.isIntersecting)) return;
-        obs.disconnect();
-        jouer();
-    }, { threshold: .5 });
-    obs.observe(bureau);
+    new IntersectionObserver(entrees => {
+        visible = entrees.at(-1).isIntersecting;
+        suivre();
+    }, { threshold: .3 }).observe(film);
 })();
 
 // ── Démo : une facture classée, étape par étape ──

@@ -405,64 +405,18 @@
                 </div>
             </div>
 
-            <!-- Démo : cinq fiches se remplissent, le visiteur valide. Sans JavaScript, ils s'affichent déjà validés. -->
+            <!-- Film de présentation des services, 22 s en boucle, son à la demande -->
             <div class="hero-right">
-                <div class="bureau" id="bureau" role="group" aria-label="Démonstration avec des exemples fictifs">
-                    <div class="bu-scene" aria-hidden="true">
-                        <div class="bu-doc bu-facture" data-bouton="Valider la facture">
-                            <p class="bu-titre">Facture</p>
-                            <p class="bu-nom">Papeterie Exemple</p>
-                            <dl>
-                                <div><dt>Total HT</dt><dd>240,00&nbsp;€</dd></div>
-                                <div><dt>TVA 20&nbsp;%</dt><dd>48,00&nbsp;€</dd></div>
-                                <div><dt>Total TTC</dt><dd>288,00&nbsp;€</dd></div>
-                            </dl>
-                            <span class="bu-tampon">Validé</span>
-                        </div>
-                        <div class="bu-doc bu-devis" data-bouton="Valider le devis">
-                            <p class="bu-titre">Devis</p>
-                            <p class="bu-nom">Boulangerie Exemple</p>
-                            <dl>
-                                <div><dt>Travaux</dt><dd>Peinture vitrine</dd></div>
-                                <div><dt>Surface</dt><dd>18&nbsp;m²</dd></div>
-                                <div><dt>Total</dt><dd>1&nbsp;260,00&nbsp;€</dd></div>
-                            </dl>
-                            <span class="bu-tampon">Validé</span>
-                        </div>
-                        <div class="bu-doc bu-mail" data-bouton="Valider la réponse">
-                            <p class="bu-titre">Mail</p>
-                            <p class="bu-nom">Fleuriste Exemple</p>
-                            <dl>
-                                <div><dt>Demande</dt><dd>Livraison samedi</dd></div>
-                                <div><dt>Réponse</dt><dd>Rédigée</dd></div>
-                                <div><dt>Classé dans</dt><dd>Commandes</dd></div>
-                            </dl>
-                            <span class="bu-tampon">Validé</span>
-                        </div>
-                        <div class="bu-doc bu-appel" data-bouton="Valider le rendez-vous">
-                            <p class="bu-titre">Appel</p>
-                            <p class="bu-nom">Salon Exemple</p>
-                            <dl>
-                                <div><dt>Demande</dt><dd>Coupe</dd></div>
-                                <div><dt>Créneau</dt><dd>Mardi, 10&nbsp;h</dd></div>
-                                <div><dt>Durée</dt><dd>45 minutes</dd></div>
-                            </dl>
-                            <span class="bu-tampon">Validé</span>
-                        </div>
-                        <div class="bu-doc bu-video" data-bouton="Valider la vidéo">
-                            <p class="bu-titre">Vidéo</p>
-                            <p class="bu-nom">Bistrot Exemple</p>
-                            <dl>
-                                <div><dt>Photos reçues</dt><dd>6</dd></div>
-                                <div><dt>Durée</dt><dd>15 secondes</dd></div>
-                                <div><dt>Format</dt><dd>Réel et TikTok</dd></div>
-                            </dl>
-                            <span class="bu-tampon">Validé</span>
-                        </div>
-                    </div>
-                    <div class="bu-barre">
-                        <p id="bu-etat">Exemples fictifs, pour la démonstration.</p>
-                        <button type="button" class="btn-primary" id="bu-valider" hidden>Valider</button>
+                <div class="film" id="film">
+                    <video poster="/assets/film/accueil.webp" width="1080" height="1080" muted loop playsinline preload="metadata"
+                        aria-label="Film de présentation : automatisation, assistant vocal, chatbot, vidéos courtes et immobilier. Exemples fictifs.">
+                        <source src="/assets/film/accueil.mp4" type="video/mp4" />
+                    </video>
+                    <div class="film-boutons">
+                        <button type="button" id="filmLecture" aria-label="Mettre en pause">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-pause" d="M8 5v14M16 5v14" /><path class="i-lire" d="M8 5l11 7-11 7z" /></svg>
+                        </button>
+                        <button type="button" id="filmSon" aria-pressed="false">Activer le son</button>
                     </div>
                 </div>
             </div>

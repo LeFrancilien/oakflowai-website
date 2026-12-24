@@ -2756,81 +2756,15 @@ footer {
   .cf *, .cf-courrier { animation-duration: .01s !important; animation-delay: 0s !important; transition-duration: .01s !important; transition-delay: 0s !important; }
 }
 
-/* ── Démo du haut de page : cinq fiches à valider ── */
-.bu-scene { position: relative; height: 430px; }
-.bu-doc {
-  position: absolute;
-  top: 40px;
-  left: 50%;
-  width: 290px;
-  height: 340px;
-  margin-left: -145px;
-  padding: 26px 26px 22px;
-  border-radius: 4px;
-  color: #06231b;
-  box-shadow: 0 18px 40px rgba(0, 0, 0, .35);
-  transition: translate .7s cubic-bezier(.3, .9, .3, 1), rotate .7s cubic-bezier(.3, .9, .3, 1), scale .7s;
-}
-.bu-facture { background: linear-gradient(155deg, #2ff0c3, #00c49a); }
-.bu-devis { background: linear-gradient(155deg, #9461ff, #6a2be0); color: #fff; }
-.bu-mail { background: linear-gradient(155deg, #6fdcff, #23b3e8); color: #04222e; }
-.bu-appel { background: linear-gradient(155deg, #ffd976, #f7ad2c); color: #2e1d00; }
-.bu-video { background: linear-gradient(155deg, #ff9fc0, #f0608f); color: #33000f; }
-.bu-titre { font-family: var(--font-h); font-size: 1.75rem; font-weight: 700; line-height: 1.1; letter-spacing: -.02em; }
-.bu-nom { margin-top: 4px; }
-.bu-doc dl { margin-top: 26px; }
-.bu-doc dl div { display: flex; justify-content: space-between; gap: 12px; padding: 9px 0; border-bottom: 1px solid color-mix(in srgb, currentColor 30%, transparent); }
-.bu-doc dd { font-weight: 700; white-space: nowrap; }
-.bu-tampon {
-  position: absolute;
-  left: 24px;
-  bottom: 24px;
-  padding: 4px 14px;
-  border: 3px solid currentColor;
-  border-radius: 4px;
-  font-family: var(--font-h);
-  font-size: 1.15rem;
-  font-weight: 700;
-  rotate: -5deg;
-}
-/* Au repos : les cinq fiches en éventail */
-.bu-facture { translate: -140px 30px; rotate: -11deg; z-index: 1; }
-.bu-devis { translate: -72px 4px; rotate: -5deg; z-index: 2; }
-.bu-mail { translate: 0 -8px; rotate: 1deg; z-index: 3; }
-.bu-appel { translate: 72px 6px; rotate: 6deg; z-index: 2; }
-.bu-video { translate: 140px 32px; rotate: 12deg; z-index: 1; }
-/* Pendant la démo : à droite ce qui attend, au centre le document en cours, à gauche ce qui est validé */
-.bureau.is-jouee .bu-doc { translate: 96px -8px; rotate: 7deg; scale: .88; z-index: 1; }
-.bureau.is-jouee .bu-doc.is-suivant { translate: 70px 0; rotate: 4deg; scale: .93; z-index: 2; }
-.bureau.is-jouee .bu-doc.is-devant { translate: 0 0; rotate: -1.5deg; scale: 1; z-index: 4; }
-.bureau.is-jouee .bu-doc.is-valide { translate: -98px 6px; rotate: -8deg; scale: .9; z-index: 3; }
-.bureau.is-jouee .bu-doc dd { clip-path: inset(0 100% 0 0); }
-.bureau.is-jouee .bu-doc.is-rempli dd { clip-path: inset(0 0 0 0); transition: clip-path .45s cubic-bezier(.3, 0, .2, 1); }
-.bu-doc.is-rempli div:nth-child(2) dd { transition-delay: .4s !important; }
-.bu-doc.is-rempli div:nth-child(3) dd { transition-delay: .8s !important; }
-.bureau.is-jouee .bu-tampon { opacity: 0; }
-.bureau.is-jouee .is-tamponne .bu-tampon { opacity: 1; animation: buTampon .35s cubic-bezier(.2, .9, .3, 1.2) both; }
-@keyframes buTampon { from { scale: 2; opacity: 0; } to { scale: 1; opacity: 1; } }
-.bu-barre { display: flex; align-items: center; justify-content: center; gap: 20px; min-height: 52px; }
-.bu-barre p { color: var(--muted2); }
-.bu-barre [hidden] { display: none; }
-.bu-barre .btn-primary { font-size: 16px; }
-.bu-barre .btn-primary:disabled { opacity: .45; cursor: default; }
-.bu-barre .btn-primary.is-presse { transform: scale(.94); }
-.bu-barre .btn-primary:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
-@media (max-width: 600px) {
-  .bu-scene { height: 352px; }
-  .bu-doc { top: 26px; width: 220px; height: 268px; margin-left: -110px; padding: 20px 18px; font-size: .88rem; text-align: left; }
-  .bu-titre { font-size: 1.4rem; }
-  .bu-doc dl { margin-top: 14px; }
-  .bu-doc dl div { padding: 7px 0; }
-  .bu-tampon { left: 18px; bottom: 16px; font-size: 1rem; }
-  .bu-facture { translate: -58px 22px; }
-  .bu-devis { translate: -30px 4px; }
-  .bu-appel { translate: 30px 6px; }
-  .bu-video { translate: 58px 24px; }
-  .bureau.is-jouee .bu-doc { translate: 56px -6px; }
-  .bureau.is-jouee .bu-doc.is-suivant { translate: 42px 0; }
-  .bureau.is-jouee .bu-doc.is-valide { translate: -56px 4px; }
-  .bu-barre { flex-direction: column; gap: 12px; min-height: 96px; justify-content: flex-start; }
-}
+/* ── Film du haut de page ── */
+.film { position: relative; width: min(100%, calc(100svh - 170px)); min-width: 300px; margin: 0 auto; border-radius: 28px; overflow: hidden; box-shadow: 0 30px 90px rgba(0, 0, 0, .55), 0 0 0 1px rgba(255, 255, 255, .1); animation: fade-up .8s .15s ease both; }
+.film video { display: block; width: 100%; height: auto; aspect-ratio: 1; background: #060910; }
+.film-boutons { position: absolute; right: 14px; top: 14px; display: flex; gap: 8px; }
+.film-boutons button { min-width: 44px; height: 44px; padding: 0 16px; border: 0; border-radius: 22px; background: rgba(6, 9, 16, .78); color: #fff; font: 500 14px 'DM Sans', sans-serif; cursor: pointer; transition: background .2s; }
+.film-boutons button:hover { background: #060910; }
+.film-boutons button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+#filmLecture { padding: 0; }
+.film svg { width: 20px; height: 20px; vertical-align: middle; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.film .i-lire, .film.is-arret .i-pause { display: none; }
+.film.is-arret .i-lire { display: inline; fill: currentColor; }
+
