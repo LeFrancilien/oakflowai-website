@@ -1904,9 +1904,26 @@ footer {
         justify-content: center;
     }
 
+    /* Le film passe juste sous le titre */
+    .hero-left {
+        display: contents;
+    }
+
+    .hero-inner {
+        gap: 0;
+        text-align: center;
+    }
+
+    .hero-left .hero-badge,
+    .hero-left h1 {
+        order: -2;
+    }
+
     .hero-right {
+        order: -1;
         width: 100%;
         max-width: 520px;
+        margin-bottom: 28px;
     }
 
     .nav-links {
