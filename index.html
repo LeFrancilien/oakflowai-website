@@ -19,7 +19,7 @@
         gtag('consent', 'default', { 'analytics_storage': 'denied' });
     </script>
     <title>Oakflow AI : Automatisation IA pour PME & TPE</title>
-    <meta name="description" content="Factures, devis, relances, mails : Oakflow AI automatise les tâches répétitives des PME et TPE, avec vos outils actuels. Premier audit gratuit de 30 minutes." />
+    <meta name="description" content="Factures, mails, appels, vidéos : Oakflow AI automatise les tâches répétitives des TPE, PME et commerces, avec vos outils actuels. Premier audit gratuit de 30 minutes." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <!-- Fonts: preload critique pour LCP -->
@@ -48,7 +48,7 @@
     <meta property="og:url" content="https://www.oakflowai.com/" />
     <meta property="og:title" content="Oakflow AI : Automatisation IA pour PME & TPE" />
     <meta property="og:description"
-        content="Factures, devis, relances, mails : Oakflow AI automatise les tâches répétitives des PME et TPE, avec vos outils actuels. Basé à Clichy." />
+        content="Factures, mails, appels, vidéos : Oakflow AI automatise les tâches répétitives des TPE, PME et commerces, avec vos outils actuels. Basé à Clichy." />
     <meta property="og:image" content="https://www.oakflowai.com/og-image.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -60,7 +60,7 @@
     <meta property="twitter:url" content="https://www.oakflowai.com/" />
     <meta property="twitter:title" content="Oakflow AI : Automatisation IA pour PME & TPE" />
     <meta property="twitter:description"
-        content="Factures, devis, relances, mails : Oakflow AI automatise les tâches répétitives des PME et TPE, avec vos outils actuels." />
+        content="Factures, mails, appels, vidéos : Oakflow AI automatise les tâches répétitives des TPE, PME et commerces, avec vos outils actuels." />
     <meta property="twitter:image" content="https://www.oakflowai.com/og-image.png" />
 
     <link rel="alternate" type="application/rss+xml" title="Blog Oakflow AI" href="https://www.oakflowai.com/feed.xml" />
@@ -379,13 +379,13 @@
                 </div>
 
                 <h1>
-                    Vos factures, devis et relances,
-                    <span class="hl">préparés pour vous.</span>
+                    Factures, mails, appels, vidéos&nbsp;:
+                    <span class="hl">l'IA prépare, vous validez.</span>
                 </h1>
 
                 <p class="hero-desc">
-                    L'automatisation IA pour les TPE et PME : les documents se remplissent avec les outils que vous
-                    utilisez déjà. Rien ne part sans votre accord.
+                    Automatisations, assistant vocal, chatbot et vidéos pour les TPE, PME et commerces. Tout se branche
+                    sur les outils que vous utilisez déjà.
                 </p>
 
                 <form id="hero-capture" class="hero-capture" novalidate>
@@ -405,9 +405,9 @@
                 </div>
             </div>
 
-            <!-- Démo : trois documents se remplissent, le visiteur valide. Sans JavaScript, ils s'affichent déjà validés. -->
+            <!-- Démo : cinq fiches se remplissent, le visiteur valide. Sans JavaScript, ils s'affichent déjà validés. -->
             <div class="hero-right">
-                <div class="bureau" id="bureau" role="group" aria-label="Démonstration avec des documents fictifs">
+                <div class="bureau" id="bureau" role="group" aria-label="Démonstration avec des exemples fictifs">
                     <div class="bu-scene" aria-hidden="true">
                         <div class="bu-doc bu-facture" data-bouton="Valider la facture">
                             <p class="bu-titre">Facture</p>
@@ -429,19 +429,39 @@
                             </dl>
                             <span class="bu-tampon">Validé</span>
                         </div>
-                        <div class="bu-doc bu-relance" data-bouton="Valider la relance">
-                            <p class="bu-titre">Relance</p>
-                            <p class="bu-nom">Garage Exemple</p>
+                        <div class="bu-doc bu-mail" data-bouton="Valider la réponse">
+                            <p class="bu-titre">Mail</p>
+                            <p class="bu-nom">Fleuriste Exemple</p>
                             <dl>
-                                <div><dt>Facture du</dt><dd>2 décembre</dd></div>
-                                <div><dt>Retard</dt><dd>12 jours</dd></div>
-                                <div><dt>Reste dû</dt><dd>460,00&nbsp;€</dd></div>
+                                <div><dt>Demande</dt><dd>Livraison samedi</dd></div>
+                                <div><dt>Réponse</dt><dd>Rédigée</dd></div>
+                                <div><dt>Classé dans</dt><dd>Commandes</dd></div>
+                            </dl>
+                            <span class="bu-tampon">Validé</span>
+                        </div>
+                        <div class="bu-doc bu-appel" data-bouton="Valider le rendez-vous">
+                            <p class="bu-titre">Appel</p>
+                            <p class="bu-nom">Salon Exemple</p>
+                            <dl>
+                                <div><dt>Demande</dt><dd>Coupe</dd></div>
+                                <div><dt>Créneau</dt><dd>Mardi, 10&nbsp;h</dd></div>
+                                <div><dt>Durée</dt><dd>45 minutes</dd></div>
+                            </dl>
+                            <span class="bu-tampon">Validé</span>
+                        </div>
+                        <div class="bu-doc bu-video" data-bouton="Valider la vidéo">
+                            <p class="bu-titre">Vidéo</p>
+                            <p class="bu-nom">Bistrot Exemple</p>
+                            <dl>
+                                <div><dt>Photos reçues</dt><dd>6</dd></div>
+                                <div><dt>Durée</dt><dd>15 secondes</dd></div>
+                                <div><dt>Format</dt><dd>Réel et TikTok</dd></div>
                             </dl>
                             <span class="bu-tampon">Validé</span>
                         </div>
                     </div>
                     <div class="bu-barre">
-                        <p id="bu-etat">Documents fictifs, pour la démonstration.</p>
+                        <p id="bu-etat">Exemples fictifs, pour la démonstration.</p>
                         <button type="button" class="btn-primary" id="bu-valider" hidden>Valider</button>
                     </div>
                 </div>

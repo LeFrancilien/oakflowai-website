@@ -326,6 +326,11 @@ h1 {
 }
 
 #hero h1 { font-size: clamp(36px, 4.7vw, 62px); text-wrap: balance; }
+#hero h1 .hl { display: block; }
+/* Grands écrans : le premier écran grandit avec la fenêtre */
+@media (min-width: 1700px) and (min-height: 900px) {
+    .hero-inner { max-width: 1300px; zoom: 1.25; }
+}
 
 h1 .hl {
     color: var(--accent);
@@ -2751,7 +2756,7 @@ footer {
   .cf *, .cf-courrier { animation-duration: .01s !important; animation-delay: 0s !important; transition-duration: .01s !important; transition-delay: 0s !important; }
 }
 
-/* ── Démo du haut de page : trois documents à valider ── */
+/* ── Démo du haut de page : cinq fiches à valider ── */
 .bu-scene { position: relative; height: 430px; }
 .bu-doc {
   position: absolute;
@@ -2768,7 +2773,9 @@ footer {
 }
 .bu-facture { background: linear-gradient(155deg, #2ff0c3, #00c49a); }
 .bu-devis { background: linear-gradient(155deg, #9461ff, #6a2be0); color: #fff; }
-.bu-relance { background: linear-gradient(155deg, #6fdcff, #23b3e8); color: #04222e; }
+.bu-mail { background: linear-gradient(155deg, #6fdcff, #23b3e8); color: #04222e; }
+.bu-appel { background: linear-gradient(155deg, #ffd976, #f7ad2c); color: #2e1d00; }
+.bu-video { background: linear-gradient(155deg, #ff9fc0, #f0608f); color: #33000f; }
 .bu-titre { font-family: var(--font-h); font-size: 1.75rem; font-weight: 700; line-height: 1.1; letter-spacing: -.02em; }
 .bu-nom { margin-top: 4px; }
 .bu-doc dl { margin-top: 26px; }
@@ -2786,10 +2793,12 @@ footer {
   font-weight: 700;
   rotate: -5deg;
 }
-/* Au repos : les trois documents en éventail */
-.bu-facture { translate: -112px 14px; rotate: -8deg; }
-.bu-devis { translate: 0 -8px; rotate: 1deg; }
-.bu-relance { translate: 112px 14px; rotate: 9deg; }
+/* Au repos : les cinq fiches en éventail */
+.bu-facture { translate: -140px 30px; rotate: -11deg; z-index: 1; }
+.bu-devis { translate: -72px 4px; rotate: -5deg; z-index: 2; }
+.bu-mail { translate: 0 -8px; rotate: 1deg; z-index: 3; }
+.bu-appel { translate: 72px 6px; rotate: 6deg; z-index: 2; }
+.bu-video { translate: 140px 32px; rotate: 12deg; z-index: 1; }
 /* Pendant la démo : à droite ce qui attend, au centre le document en cours, à gauche ce qui est validé */
 .bureau.is-jouee .bu-doc { translate: 96px -8px; rotate: 7deg; scale: .88; z-index: 1; }
 .bureau.is-jouee .bu-doc.is-suivant { translate: 70px 0; rotate: 4deg; scale: .93; z-index: 2; }
@@ -2810,14 +2819,16 @@ footer {
 .bu-barre .btn-primary.is-presse { transform: scale(.94); }
 .bu-barre .btn-primary:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
 @media (max-width: 600px) {
-  .bu-scene { height: 330px; }
+  .bu-scene { height: 352px; }
   .bu-doc { top: 26px; width: 220px; height: 268px; margin-left: -110px; padding: 20px 18px; font-size: .88rem; text-align: left; }
   .bu-titre { font-size: 1.4rem; }
   .bu-doc dl { margin-top: 14px; }
   .bu-doc dl div { padding: 7px 0; }
   .bu-tampon { left: 18px; bottom: 16px; font-size: 1rem; }
-  .bu-facture { translate: -58px 12px; }
-  .bu-relance { translate: 58px 12px; }
+  .bu-facture { translate: -58px 22px; }
+  .bu-devis { translate: -30px 4px; }
+  .bu-appel { translate: 30px 6px; }
+  .bu-video { translate: 58px 24px; }
   .bureau.is-jouee .bu-doc { translate: 56px -6px; }
   .bureau.is-jouee .bu-doc.is-suivant { translate: 42px 0; }
   .bureau.is-jouee .bu-doc.is-valide { translate: -56px 4px; }

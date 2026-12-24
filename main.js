@@ -479,12 +479,12 @@ bars.forEach(b => {
             doc.classList.remove('is-suivant');
             doc.classList.add('is-devant');
             docs[i + 1]?.classList.add('is-suivant');
-            etat.textContent = "L'IA prépare le document";
+            etat.textContent = "L'IA prépare";
             bouton.textContent = doc.dataset.bouton;
             bouton.hidden = false;
-            await pause(700);
+            await pause(550);
             doc.classList.add('is-rempli');
-            await pause(1300);
+            await pause(1250);
 
             etat.textContent = 'À vous de valider';
             bouton.disabled = false;
@@ -496,7 +496,7 @@ bars.forEach(b => {
                     await pause(180);
                     bouton.classList.remove('is-presse');
                     ok();
-                }, 1900);
+                }, 1300);
             });
             valider = null;
             bouton.disabled = true;
@@ -506,7 +506,7 @@ bars.forEach(b => {
         }
 
         bureau.classList.remove('is-jouee');
-        etat.textContent = 'Trois documents prêts (exemples fictifs)';
+        etat.textContent = 'Cinq tâches prêtes (exemples fictifs)';
         bouton.textContent = 'Revoir';
         bouton.disabled = false;
     }
